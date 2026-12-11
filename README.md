@@ -2,7 +2,7 @@
 
 **[Who gave the agent permission?](https://zelicerica.github.io/AI-Protocols/)**  
 An identity architect’s guide to AI agents, delegated access and the systems that decide what happens next.  
-By **Erica Zelickowski** · December 11, 2026
+By **Erica Zelickowski** · December 11, 2026 · [CC BY-NC 4.0](LICENSE.md)
 
 [Read the article](https://zelicerica.github.io/AI-Protocols/) · [Search the guide](https://zelicerica.github.io/AI-Protocols/#index) · [View the PDF](Who-Gave-the-Agent-Permission.pdf) · [Browse the sources](sources.csv)
 
@@ -34,3 +34,11 @@ Dashed outlines identify trust zones. Follow the numbered steps in order. The ag
 ## Site files
 
 GitHub Pages serves the root of the main branch. Open [index.html](index.html) locally to read the article offline. The search, filters and diagrams run in the browser. Keep the PDF and source index alongside it for offline access to those files. The [licenses directory](licenses/) contains the notices for the embedded fonts.
+
+## License and attribution
+
+The original article, guide, diagrams and infographics are licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt them for noncommercial purposes with attribution. Indicate any changes you made.
+
+> [Who gave the agent permission?](https://zelicerica.github.io/AI-Protocols/) by Erica Zelickowski, 2026. Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+See the [license notice](LICENSE.md) for scope and exclusions. The site software, third-party specifications and fonts are outside this content license.
