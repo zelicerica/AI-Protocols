@@ -38,6 +38,7 @@ Short videos explain one protocol at a time. Each one tests the protocol with wo
 | [A Letter of Introduction](https://zelicerica.github.io/AI-Protocols/#film-a-letter-of-introduction) | ID-JAG | 3:55 |
 | [An ID Card for Every Bee](https://zelicerica.github.io/AI-Protocols/#film-an-id-card-for-every-bee) | SPIFFE and SPIRE | 4:36 |
 | [No, But You Can Ask](https://zelicerica.github.io/AI-Protocols/#film-no-but-you-can-ask) | AuthZEN AARP | 3:17 |
+| [Ring the Bell](https://zelicerica.github.io/AI-Protocols/#film-ring-the-bell) | Shared Signals, CAEP and RISC | 3:31 |
 
 ## Reading the diagrams
 

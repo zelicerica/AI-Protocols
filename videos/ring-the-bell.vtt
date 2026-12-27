@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00.700 --> 00:05.665
+First, who's who. The bee is Maya's agent.
+The flower is an AI model, and its
+
+00:05.665 --> 00:10.824
+pot is the agent that answers for it. And
+the front desk is where Maya signs in.
+
+00:11.423 --> 00:15.075
+Last time, we took a bee off the list, and
+its old card kept
+
+00:15.075 --> 00:19.032
+working for almost a minute. Why? Because
+nobody told the garden.
+
+00:19.532 --> 00:23.142
+It happens all the time. Maya signs out, or
+loses her
+
+00:23.142 --> 00:26.957
+laptop, or changes jobs. The desk knows. But
+her bee may
+
+00:26.957 --> 00:30.839
+be busy in a garden far away, still holding
+a good token.
+
+00:31.539 --> 00:34.280
+What if there was a bell? When something
+changes at
+
+00:34.280 --> 00:37.182
+the desk, it rings in every garden that
+needs to know.
+
+00:37.783 --> 00:41.860
+That's Shared Signals, a standard from the
+OpenID Foundation. It
+
+00:41.860 --> 00:46.002
+comes with two lists of reasons to ring. One
+is called CAEP. It's
+
+00:46.002 --> 00:50.271
+for sessions and devices, like when someone
+signs out. The other is
+
+00:50.271 --> 00:54.476
+called RISC. It's for accounts in trouble,
+like a stolen password.
+
+00:55.176 --> 00:56.549
+It works in five steps.
+
+00:57.250 --> 01:00.354
+Step one: connect the wire. The garden looks
+up the desk,
+
+01:00.354 --> 01:03.676
+learns what its signature looks like, and
+says: ring me here.
+
+01:04.376 --> 01:06.873
+Step two: test it. The garden asks for a
+
+01:06.873 --> 01:09.557
+test ring. If it hears one, the line works.
+
+01:10.257 --> 01:14.039
+Step three: something changes. Maya signs
+out. The desk writes
+
+01:14.039 --> 01:17.700
+a short, signed note. It says which session
+ended, and when.
+
+01:18.400 --> 01:22.838
+Step four: ring. The note goes to the
+garden, and the garden checks it first.
+
+01:22.838 --> 01:27.046
+Is it really from our desk? Is it meant for
+us? Have we heard it already?
+
+01:27.746 --> 01:31.674
+Step five: act. The garden finds the jobs
+that came from that
+
+01:31.674 --> 01:35.665
+session, and stops them. The standard
+doesn't do this part. It
+
+01:35.665 --> 01:39.593
+only brings the news. What happens next is
+up to each garden.
+
+01:40.293 --> 01:43.644
+We built this and timed it. Without a bell,
+the bee kept
+
+01:43.644 --> 01:47.175
+working for fifty-three seconds after Maya
+signed out. With
+
+01:47.175 --> 01:50.406
+the bell, it stopped in less than a tenth of
+a second.
+
+01:51.007 --> 01:54.234
+Then Maya signed in twice, with two bees. We
+ended one
+
+01:54.234 --> 01:57.281
+session. One bee stopped, and the other
+carried on.
+
+01:57.781 --> 02:01.385
+We tried to stop the second bee with fake
+notes. One was
+
+02:01.385 --> 02:04.860
+forged. One had an unknown signature. One
+was really a
+
+02:04.860 --> 02:08.592
+token, dressed up as a note. The garden
+ignored all three.
+
+02:09.293 --> 02:13.915
+Now, the part that's easy to forget. We cut
+the wire. Maya signed out, and
+
+02:13.915 --> 02:18.538
+the desk rang, but nobody heard. The bee
+worked on for fifty-four seconds.
+
+02:19.139 --> 02:23.307
+So a bell needs two helpers. First, notice
+the silence. Our garden
+
+02:23.307 --> 02:27.223
+kept asking for test rings. When two in a
+row went missing, it
+
+02:27.223 --> 02:30.950
+paused its most careful job. That took about
+three seconds.
+
+02:31.550 --> 02:36.407
+Second, take one last look. Before a report
+leaves, the garden asks the desk:
+
+02:36.407 --> 02:41.138
+is this session still open? The answer was
+no, so the report stayed inside.
+
+02:41.837 --> 02:45.684
+This matters even more for teams. One sign-
+in can start many
+
+02:45.684 --> 02:49.850
+jobs, in many gardens. So each garden has to
+write down which job
+
+02:49.850 --> 02:53.952
+came from which sign-in. The bell can't work
+that out by itself.
+
+02:54.652 --> 02:58.497
+So, what does the bell prove? That the desk
+said something changed, and when.
+
+02:58.948 --> 03:01.646
+What does it leave open? A bell can be late,
+or
+
+03:01.646 --> 03:04.460
+never arrive. And each garden decides what
+to do.
+
+03:04.909 --> 03:08.246
+And what should you add? Tokens that run out
+soon. Test
+
+03:08.246 --> 03:11.340
+rings. And one last look before anything
+important.
+
+03:12.039 --> 03:16.599
+All three parts were finished in 2025. But
+their signals are about
+
+03:16.599 --> 03:21.574
+people, devices, and accounts. None of them
+is made just for agents yet.
+
+03:22.274 --> 03:26.704
+Until then, the idea is simple. When Maya
+leaves, her bees should hear about it.
