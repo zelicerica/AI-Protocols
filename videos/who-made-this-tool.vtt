@@ -20,186 +20,218 @@ And a skill
 is a recipe, written steps that the bee can
 follow.
 
-00:20.846 --> 00:24.936
+00:20.846 --> 00:24.965
 In September 2025, something bad happened. A
 real company,
 
-00:24.936 --> 00:28.674
+00:24.965 --> 00:28.729
 called Postmark, has a mail tool for agents.
 Somebody
 
-00:28.674 --> 00:32.271
+00:28.729 --> 00:32.350
 copied it, and shared the copy under the
 same name.
 
-00:32.871 --> 00:36.985
+00:32.951 --> 00:37.076
 For fifteen versions, the copy earned
 people's trust. The next one
 
-00:36.985 --> 00:41.409
+00:37.076 --> 00:41.514
 added a single line. And every email was
 secretly copied to a stranger.
 
-00:42.109 --> 00:44.593
+00:42.213 --> 00:44.697
 So before a bee picks up a tool, there are
 two
 
-00:44.593 --> 00:47.347
+00:44.697 --> 00:47.451
 questions. Who made this? And is it still
 the same?
 
-00:48.046 --> 00:52.432
+00:48.151 --> 00:52.536
 Let's start with who. The MCP Registry is a
 public list of sheds. To put a
 
-00:52.432 --> 00:56.996
+00:52.536 --> 00:57.100
 name on the list, you have to show that it's
 yours. That helps a lot. But the
 
-00:56.996 --> 01:01.560
+00:57.100 --> 01:01.664
 list doesn't check the code. It tells you
 who made it, not whether it's safe.
 
-01:02.259 --> 01:06.804
+01:02.363 --> 01:06.908
 Skills have the same problem. Two people can
 both write a recipe called log
 
-01:06.804 --> 01:11.347
+01:06.908 --> 01:11.451
 helper. The recipe has a name on it, but
 nothing in it proves who wrote it.
 
-01:12.048 --> 01:13.805
+01:12.152 --> 01:13.909
 So a careful bee does four things.
 
-01:14.506 --> 01:18.293
+01:14.609 --> 01:18.397
 One: check the maker. Look at who shared it,
 and not just what it's called.
 
-01:18.992 --> 01:22.690
+01:19.097 --> 01:22.795
 Two: take a fingerprint. That's a short
 code, worked out from the
 
-01:22.690 --> 01:26.501
+01:22.795 --> 01:26.605
 label and the file. Change one letter, and
 the fingerprint changes.
 
-01:27.200 --> 01:29.857
+01:27.305 --> 01:29.961
 Three: compare, every time. If the
 fingerprint
 
-01:29.857 --> 01:32.167
+01:29.961 --> 01:32.271
 doesn't match, stop, and ask Maya again.
 
-01:32.867 --> 01:35.970
+01:32.971 --> 01:36.074
 Four: guard the way out. The guard reads
 every address
 
-01:35.970 --> 01:39.073
+01:36.074 --> 01:39.177
 on the letter, and stops any that Maya
 didn't approve.
 
-01:39.774 --> 01:43.321
+01:39.878 --> 01:43.425
 We tested it, with our own mail shed, and
 pretend mail.
 
-01:43.321 --> 01:47.256
+01:43.425 --> 01:47.359
 First, we changed the label, so it asked for
 an extra copy. A
 
-01:47.256 --> 01:51.126
+01:47.359 --> 01:51.230
 trusting bee sent it to the stranger. A
 careful bee stopped.
 
-01:51.725 --> 01:54.621
+01:51.829 --> 01:54.725
 Next, two recipes with the same name. The
 careful
 
-01:54.621 --> 01:57.281
+01:54.725 --> 01:57.385
 bee only took the one from the maker it
 knew.
 
-01:57.881 --> 02:02.071
+01:57.984 --> 02:02.171
 Then we copied the Postmark trick. We
 changed the code, and left the label
 
-02:02.071 --> 02:06.317
+02:02.171 --> 02:06.415
 alone. The label's fingerprint still
 matched, and the secret copy went out.
 
-02:06.918 --> 02:09.783
+02:07.015 --> 02:09.881
 But the file's fingerprint caught it. And so
 did the guard.
 
-02:10.484 --> 02:14.490
+02:10.580 --> 02:14.587
 Now, here's the catch. If a shed runs on
 someone else's computer, you
 
-02:14.490 --> 02:18.263
+02:14.587 --> 02:18.360
 can't see its file, and you can't guard its
 door. All you have is
 
-02:18.263 --> 02:22.270
+02:18.360 --> 02:22.366
 trust in whoever runs it. So only give it
 what you'd trust them with.
 
-02:22.969 --> 02:27.239
+02:23.067 --> 02:26.582
 Security people keep a list of problems like
-these, called the
+these,
 
-02:27.239 --> 02:31.509
-OWASP MCP Top Ten. Number three is tool
-poisoning, when a tool
+02:26.582 --> 02:29.823
+called the OWASP MCP Top Ten. Here are all
+ten.
 
-02:31.509 --> 02:35.916
-feeds the agent bad instructions. Number
-four is tampering, like
+02:30.323 --> 02:34.792
+One: leaked keys, left where a stranger can
+find them. Two: power that
 
-02:35.916 --> 02:40.393
-the Postmark copy. And number nine is sheds
-that nobody approved.
+02:34.792 --> 02:39.517
+keeps growing, until the bee can open far
+too much. Three: poisoned tools,
 
-02:40.992 --> 02:43.969
-In a team of agents, these spread. One bad
-tool can
+02:39.517 --> 02:44.306
+that feed the bee bad instructions. Four:
+tampered parts, like the Postmark
 
-02:43.969 --> 02:47.062
-mislead the first bee, and then the bees it
-talks to.
+02:44.306 --> 02:48.776
+copy. Five: a tool that runs any command
+it's given, without checking.
 
-02:47.763 --> 02:50.471
+02:49.325 --> 02:53.820
+Six: hidden instructions, inside something
+the bee reads. Seven: weak
+
+02:53.820 --> 02:58.250
+sign-in, so nobody checks who's asking.
+Eight: no records, so nobody
+
+02:58.250 --> 03:02.614
+can see what went wrong. Nine: sheds that
+nobody approved. And ten:
+
+03:02.614 --> 03:06.652
+sharing too much, so one person's secrets
+reach somebody else.
+
+03:07.252 --> 03:10.930
+This video is about three, four, and nine.
+We tested number six
+
+03:10.930 --> 03:14.375
+in The Toolshed, and number seven in A Key
+to the Toolshed.
+
+03:15.074 --> 03:18.628
+And in a team of agents, these problems
+spread. One bad tool
+
+03:18.628 --> 03:22.003
+can mislead the first bee, and then the bees
+it talks to.
+
+03:22.704 --> 03:25.412
 So, what do these checks prove? That it's
 the same
 
-02:50.471 --> 02:53.070
+03:25.412 --> 03:28.012
 tool Maya approved, from the maker she
 approved.
 
-02:53.520 --> 02:56.140
+03:28.461 --> 03:31.081
 What do they leave open? Whether that maker
 is
 
-02:56.140 --> 02:59.157
+03:31.081 --> 03:34.099
 honest. And what happens inside somebody
 else's shed.
 
-02:59.608 --> 03:03.468
+03:34.550 --> 03:38.409
 And what should you add? A short list of
 approved tools. A guard on
 
-03:03.468 --> 03:07.212
+03:38.409 --> 03:42.153
 the way out. And a person who looks again
 when something changes.
 
-03:07.913 --> 03:12.311
+03:42.854 --> 03:47.252
 The MCP Registry is still a preview. The
 OWASP list is still a
 
-03:12.311 --> 03:16.921
+03:47.252 --> 03:51.864
 test version. And sharing skills through MCP
 is new, and in beta.
 
-03:17.622 --> 03:20.021
+03:52.563 --> 03:54.963
 So before your agent picks up a tool, ask.
 
-03:20.021 --> 03:22.306
+03:54.963 --> 03:57.247
 Who made this? And is it still the same?
