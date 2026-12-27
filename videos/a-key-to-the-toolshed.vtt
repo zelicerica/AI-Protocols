@@ -1,0 +1,172 @@
+WEBVTT
+
+00:00.700 --> 00:05.006
+This video is about MCP sign-in. That's how
+an AI agent
+
+00:05.006 --> 00:08.999
+gets into a toolshed, using MCP and OAuth
+together.
+
+00:09.599 --> 00:14.428
+First, who's who. The bee is Maya's agent.
+The toolshed is an MCP server,
+
+00:14.428 --> 00:19.126
+a program that offers tools. And the front
+desk is the sign-in service.
+
+00:19.725 --> 00:23.654
+In our last two videos, the bee learned to
+use tools, and learned to get a
+
+00:23.654 --> 00:27.794
+ticket. Now let's put them together. Because
+there are thousands of sheds. And
+
+00:27.794 --> 00:31.935
+when the bee meets a new one, it has to work
+out where to get a ticket for it.
+
+00:32.634 --> 00:33.884
+It takes five steps.
+
+00:34.585 --> 00:39.145
+Step one: knock. The bee tries the door with
+no ticket. The shed says no. But
+
+00:39.145 --> 00:43.469
+it's a helpful no. There's a sign on the
+door, and it says where to look.
+
+00:44.170 --> 00:47.001
+Step two: read the sign. It says two things:
+which
+
+00:47.001 --> 00:50.003
+shed this is, and which front desk makes its
+tickets.
+
+00:50.703 --> 00:54.769
+Step three: check the desk. Is this a desk
+we know? Does the name on
+
+00:54.769 --> 00:58.716
+its own page match? If not, stop here,
+before Maya types anything.
+
+00:59.415 --> 01:02.912
+Step four: ask for a ticket to this one
+shed. Maya signs
+
+01:02.912 --> 01:06.346
+in, and says yes. The ticket has the shed's
+name on it.
+
+01:07.046 --> 01:10.925
+Step five: go back, and show it. The shed
+checks that the ticket
+
+01:10.925 --> 01:14.742
+was made for this shed, and nobody else's.
+Then the door opens.
+
+01:15.442 --> 01:20.373
+We built this with the official software,
+and a real sign-in server. Five steps,
+
+01:20.373 --> 01:24.935
+from knock to ticket, in less than a tenth
+of a second. Not counting Maya.
+
+01:25.635 --> 01:29.748
+Then we tried to cheat. We took a real
+ticket, for the mail shed, and
+
+01:29.748 --> 01:33.802
+showed it at the log shed. Refused. Same
+desk, same bee, wrong shed.
+
+01:34.402 --> 01:38.323
+We put up a fake sign, pointing to a fake
+desk. A trusting bee went
+
+01:38.323 --> 01:42.653
+straight there, and brought Maya along. A
+careful bee stopped at the sign.
+
+01:43.254 --> 01:46.841
+And when an answer came back from the wrong
+desk, the bee threw it away.
+
+01:47.542 --> 01:51.574
+There's one more mistake, and it's the shed
+that makes it. Our
+
+01:51.574 --> 01:55.411
+shed keeps its big book in a library next
+door. A lazy shed
+
+01:55.411 --> 01:59.248
+just passes the bee's ticket along. MCP says
+never do that.
+
+01:59.849 --> 02:03.126
+We tried it, and the library refused. The
+ticket had the
+
+02:03.126 --> 02:06.520
+wrong name on it. The right way is for the
+shed to get its
+
+02:06.520 --> 02:09.739
+own ticket. Then the library knows who's
+really asking.
+
+02:10.438 --> 02:15.081
+That matters when agents work in teams. If
+tickets get passed along, nobody
+
+02:15.081 --> 02:19.538
+can tell who did what. One name on each
+ticket keeps the story straight.
+
+02:20.237 --> 02:24.331
+So, what does it prove? That Maya said yes,
+for this bee, at this one shed.
+
+02:24.782 --> 02:27.773
+What does it leave open? The shed itself
+could still be
+
+02:27.773 --> 02:30.819
+bad. And a copied ticket still works, until
+it runs out.
+
+02:31.270 --> 02:34.696
+And what should you add? A list of desks you
+trust. Tickets
+
+02:34.696 --> 02:38.298
+that run out soon. And a wax seal, once your
+tools support it.
+
+02:38.997 --> 02:43.300
+Sign-in is optional in MCP, so not every
+shed asks for a
+
+02:43.300 --> 02:47.525
+ticket. The rules we tested are from July
+2026. And the
+
+02:47.525 --> 02:51.520
+wax seal, called DPoP, is still an
+experiment there.
+
+02:52.221 --> 02:54.901
+So when you meet a new shed: read the sign,
+check
+
+02:54.901 --> 02:57.472
+the desk, and get a ticket with one name on
+it.

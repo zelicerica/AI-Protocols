@@ -33,7 +33,11 @@ Short videos explain one protocol at a time. Each one tests the protocol with wo
 
 | Video | Protocol | Length |
 | --- | --- | --- |
+| [The Toolshed](https://zelicerica.github.io/AI-Protocols/#film-the-toolshed) | MCP | 3:26 |
+| [A Key to the Toolshed](https://zelicerica.github.io/AI-Protocols/#film-a-key-to-the-toolshed) | MCP sign-in | 3:01 |
+| [Who Made This Tool?](https://zelicerica.github.io/AI-Protocols/#film-who-made-this-tool) | MCP Registry, Agent Skills and OWASP MCP Top 10 | 3:26 |
 | [Calling Cards](https://zelicerica.github.io/AI-Protocols/#film-calling-cards) | A2A and Agent Cards | 4:36 |
+| [The Name Tag and the Ticket](https://zelicerica.github.io/AI-Protocols/#film-the-name-tag-and-the-ticket) | OpenID Connect, OAuth and PKCE | 3:11 |
 | [The Wax Seal](https://zelicerica.github.io/AI-Protocols/#film-the-wax-seal) | DPoP | 3:08 |
 | [A Letter of Introduction](https://zelicerica.github.io/AI-Protocols/#film-a-letter-of-introduction) | ID-JAG | 3:55 |
 | [An ID Card for Every Bee](https://zelicerica.github.io/AI-Protocols/#film-an-id-card-for-every-bee) | SPIFFE and SPIRE | 4:36 |
