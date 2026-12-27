@@ -1,0 +1,267 @@
+WEBVTT
+
+00:00.700 --> 00:04.435
+First, who's who. The bee is Maya's agent.
+The flower is an
+
+00:04.435 --> 00:08.171
+AI model, and its pot is the agent that
+answers for it. And
+
+00:08.171 --> 00:11.591
+this greenhouse is a computer. That's where
+they live.
+
+00:12.191 --> 00:16.103
+In our other videos, the bee carried tokens,
+letters, and seals. But
+
+00:16.103 --> 00:19.899
+we skipped a question. How does the bee
+prove it's really the bee?
+
+00:20.399 --> 00:24.440
+Usually, the answer is a password. But a
+password has to be kept
+
+00:24.440 --> 00:28.417
+somewhere. It can be copied, leaked, or
+forgotten in a file for
+
+00:28.417 --> 00:31.888
+years. And anyone who has it can pretend to
+be the bee.
+
+00:32.588 --> 00:36.087
+What if nobody had to keep a password? What
+if the bee was given
+
+00:36.087 --> 00:39.585
+an ID card, because someone looked, and saw
+that it was the bee?
+
+00:40.185 --> 00:44.126
+That's what SPIFFE and SPIRE do. They sound
+alike, so here's the
+
+00:44.126 --> 00:48.498
+difference. SPIFFE is the standard. It says
+what an ID card looks like.
+
+00:48.498 --> 00:52.747
+SPIRE is the software that checks who's who,
+and hands the cards out.
+
+00:53.247 --> 00:55.928
+Both are free and open. The project lists
+
+00:55.928 --> 00:58.478
+users like Bloomberg, GitHub, and Uber.
+
+00:59.177 --> 01:02.774
+SPIRE has two parts. There's one head
+office. And in every
+
+01:02.774 --> 01:06.867
+greenhouse, there's a clerk. SPIRE calls the
+clerk an agent, which
+
+01:06.867 --> 01:11.083
+is confusing, because it isn't an AI agent.
+So we'll just say clerk.
+
+01:11.584 --> 01:13.353
+Getting a card takes five steps.
+
+01:14.054 --> 01:17.931
+Step one: check the greenhouse. Before the
+head office trusts a
+
+01:17.931 --> 01:21.685
+clerk, the clerk has to prove which computer
+it's on. A cloud
+
+01:21.685 --> 01:25.193
+company can vouch for it. In our test, we
+used a one-time
+
+01:25.193 --> 01:28.885
+ticket. When we tried the same ticket twice,
+it was refused.
+
+01:29.585 --> 01:33.527
+Step two: the list. Someone writes down who
+belongs here. The bee:
+
+01:33.527 --> 01:37.468
+this user, and this exact program. The log
+checker: that user, and
+
+01:37.468 --> 01:41.170
+that program. If you're not on the list, you
+don't get a card.
+
+01:41.870 --> 01:45.642
+Step three: ask. The bee asks the clerk one
+question: who am
+
+01:45.642 --> 01:49.414
+I? It doesn't send a password. It doesn't
+even say its name.
+
+01:50.114 --> 01:54.137
+Step four: look. The clerk doesn't take the
+bee's word for anything. It
+
+01:54.137 --> 01:58.160
+asks the computer: who is running this
+program, and what's in the file?
+
+01:58.160 --> 02:01.956
+Then it checks the list. It's like a
+colleague who knows your face.
+
+02:02.656 --> 02:06.979
+Step five: the card. If everything matches,
+the bee gets an ID card.
+
+02:06.979 --> 02:10.919
+It has a name that looks like a web address,
+the head office's
+
+02:10.919 --> 02:15.115
+signature, and an end time. In our test, a
+card lasted one minute.
+
+02:15.615 --> 02:19.854
+The name isn't a secret. The card also comes
+with a private key that
+
+02:19.854 --> 02:23.845
+only the bee holds. So a photo of the card
+is no use to a thief.
+
+02:24.544 --> 02:29.369
+Now two agents can meet. The bee shows its
+card. The log checker shows its own.
+
+02:29.369 --> 02:34.132
+Each one checks the head office's signature,
+against a copy the clerk gave it.
+
+02:34.132 --> 02:38.834
+Now both know who they're talking to, and
+the line between them is encrypted.
+
+02:39.334 --> 02:41.804
+And before a card runs out, the clerk brings
+
+02:41.804 --> 02:44.217
+a new one. Nobody has to remember anything.
+
+02:44.918 --> 02:48.791
+We ran the real SPIRE with our own agents.
+The bee had its card in
+
+02:48.791 --> 02:52.899
+about a twentieth of a second, and the log
+checker did its usual work.
+
+02:53.399 --> 02:57.459
+Then we tried to cheat. The bee's program,
+run by a different user:
+
+02:57.459 --> 03:01.580
+no card. The right user, but with one line
+of code changed: no card.
+
+03:01.580 --> 03:05.762
+A home-made card, with the bee's name on it:
+turned away at the gate.
+
+03:06.262 --> 03:10.080
+And the tune writer? It had a real card, and
+the gate still said no.
+
+03:10.080 --> 03:14.235
+Because a card says who you are. It doesn't
+say what you're allowed to do.
+
+03:14.936 --> 03:18.807
+That's how this fits with the rest. The card
+says who you are. The
+
+03:18.807 --> 03:22.854
+token, or the letter, says what you may do.
+The rulebook decides. And
+
+03:22.854 --> 03:26.960
+the card can replace the password that was
+hiding underneath them all.
+
+03:27.560 --> 03:31.784
+That helps teams of agents. A new one can
+start up in any greenhouse,
+
+03:31.784 --> 03:35.948
+and get its card in moments, with no secret
+to hand out. And gardens
+
+03:35.948 --> 03:39.990
+run by different companies can agree to
+accept each other's cards.
+
+03:40.689 --> 03:43.576
+It has limits. Someone still has to keep the
+list, and
+
+03:43.576 --> 03:46.355
+that's harder when agents come and go by the
+minute.
+
+03:46.855 --> 03:50.841
+A card proves which program is running, not
+whether it's behaving
+
+03:50.841 --> 03:54.520
+well. An AI agent can be the real one, and
+still be tricked.
+
+03:55.020 --> 03:58.808
+And taking someone off the list isn't
+instant. In our test, new
+
+03:58.808 --> 04:02.776
+cards stopped right away. But the old card
+kept working for almost
+
+04:02.776 --> 04:06.444
+a minute, until it ran out. That's why cards
+should be short.
+
+04:07.145 --> 04:11.054
+This isn't a new idea. SPIFFE and SPIRE
+graduated at the
+
+04:11.054 --> 04:14.824
+Cloud Native Computing Foundation in 2022.
+And they're
+
+04:14.824 --> 04:18.384
+still growing. The version we ran was six
+days old.
+
+04:19.084 --> 04:22.573
+So: check the computer. Keep a list. Look,
+don't just ask.
+
+04:22.573 --> 04:26.124
+Hand out short-lived cards. And let both
+sides show theirs.
+
+04:26.723 --> 04:29.088
+Then when a gate asks, who are you? The bee
+
+04:29.088 --> 04:31.617
+doesn't need a secret. It just shows its
+card.

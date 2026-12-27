@@ -27,13 +27,25 @@ The article follows one request through sign-in, delegation, a tool call and a p
 | How can an operator trace an agent run? | [OpenTelemetry for generative AI](https://zelicerica.github.io/AI-Protocols/#e113) |
 | Which risks should a design review cover? | [OWASP Top 10 for Agentic Applications](https://zelicerica.github.io/AI-Protocols/#e126) |
 
+## Watch
+
+Short videos explain one protocol at a time. Each one tests the protocol with working code and shows where its protection stops. They were made with Claude, an AI from Anthropic, and use a synthetic voice.
+
+| Video | Protocol | Length |
+| --- | --- | --- |
+| [Calling Cards](https://zelicerica.github.io/AI-Protocols/#film-calling-cards) | A2A and Agent Cards | 4:36 |
+| [The Wax Seal](https://zelicerica.github.io/AI-Protocols/#film-the-wax-seal) | DPoP | 3:08 |
+| [A Letter of Introduction](https://zelicerica.github.io/AI-Protocols/#film-a-letter-of-introduction) | ID-JAG | 3:55 |
+| [An ID Card for Every Bee](https://zelicerica.github.io/AI-Protocols/#film-an-id-card-for-every-bee) | SPIFFE and SPIRE | 4:36 |
+| [No, But You Can Ask](https://zelicerica.github.io/AI-Protocols/#film-no-but-you-can-ask) | AuthZEN AARP | 3:17 |
+
 ## Reading the diagrams
 
 Dashed outlines identify trust zones. Follow the numbered steps in order. The agency, requests and implementation choices are illustrative. The status of each specification applies to the edition cited. Check the linked source before implementing a draft.
 
 ## Site files
 
-GitHub Pages serves the root of the main branch. Open [index.html](index.html) locally to read the article offline. The search, filters and diagrams run in the browser. Keep the PDF and source index alongside it for offline access to those files. The [licenses directory](licenses/) contains the notices for the embedded fonts.
+GitHub Pages serves the root of the main branch. Open [index.html](index.html) locally to read the article offline. The search, filters and diagrams run in the browser. Keep the PDF, source index and [videos directory](videos/) alongside it for offline access to those files. The [licenses directory](licenses/) contains the notices for the embedded fonts.
 
 ## License and attribution
 

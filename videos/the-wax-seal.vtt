@@ -1,0 +1,185 @@
+WEBVTT
+
+00:00.700 --> 00:05.345
+First, who's who. The bee is an agent, out
+running an errand. The flower
+
+00:05.345 --> 00:10.055
+is an AI model. And the pot it grows in is
+the agent that answers for it.
+
+00:10.654 --> 00:15.767
+To get in, the bee shows a token. Think of
+it as a ticket. But an ordinary token
+
+00:15.767 --> 00:20.559
+works for anyone who holds it. If a thief
+copies it, the thief gets in too.
+
+00:21.059 --> 00:24.289
+DPoP fixes that. The token only works
+together with
+
+00:24.289 --> 00:27.393
+a wax seal. And only this bee can make that
+seal.
+
+00:28.193 --> 00:31.663
+The name is short for Demonstrating Proof of
+Possession.
+
+00:31.663 --> 00:34.701
+In plain words: prove this token is really
+yours.
+
+00:35.301 --> 00:38.018
+It has five parts. Let's take them one at a
+time.
+
+00:38.719 --> 00:42.709
+Part one: the keys. The bee makes a matching
+pair. The private key
+
+00:42.709 --> 00:46.821
+is a stamp. The bee keeps it, and never
+shares it. The public key is
+
+00:46.821 --> 00:50.752
+the pattern the stamp leaves. Anyone can
+have a copy, to compare.
+
+00:51.451 --> 00:54.896
+Part two: the token. The bee goes to a sign-
+in service,
+
+00:54.896 --> 00:58.465
+and shows its pattern. The service prints
+that pattern on
+
+00:58.465 --> 01:01.909
+the token. Now the token and the stamp
+belong together.
+
+01:02.609 --> 01:06.785
+Part three: the proof. That's the wax seal.
+The bee makes a new one for
+
+01:06.785 --> 01:10.902
+every request. It holds four facts: where
+it's going, what time it was
+
+01:10.902 --> 01:14.843
+made, which token it goes with, and a number
+that's used only once.
+
+01:15.543 --> 01:18.470
+Part four: the request. The bee sends three
+things
+
+01:18.470 --> 01:21.573
+together. The message, the token, and the
+fresh seal.
+
+01:22.274 --> 01:26.096
+Part five: the check. The agent asks a few
+simple questions.
+
+01:26.096 --> 01:29.983
+Is the token real? Does the pattern on the
+seal match the one
+
+01:29.983 --> 01:33.870
+on the token? Is it addressed to me? Is it
+fresh? Have I seen
+
+01:33.870 --> 01:37.502
+this number before? If it all checks out,
+the gate opens.
+
+01:38.302 --> 01:42.414
+So what happens to a thief? We tried it with
+our own agents. First,
+
+01:42.414 --> 01:46.281
+an ordinary token. The bee was tricked into
+giving it to a fake
+
+01:46.281 --> 01:50.148
+agent. The fake passed it to the real one,
+and the gate opened.
+
+01:50.748 --> 01:54.338
+Then we tried the same trick with DPoP. The
+seal was addressed
+
+01:54.338 --> 01:57.813
+to the fake, not to the real agent. So the
+gate stayed shut.
+
+01:58.313 --> 02:02.191
+What if the thief makes its own seal? Wrong
+pattern. What if it
+
+02:02.191 --> 02:05.947
+reuses an old one? Already used, or out of
+date. All refused.
+
+02:06.647 --> 02:10.404
+This matters more as agents become more
+dynamic. They meet new
+
+02:10.404 --> 02:14.586
+agents, and ask them for help, with nobody
+setting things up by hand.
+
+02:15.186 --> 02:18.360
+Say the log checker needs a report writer.
+It doesn't
+
+02:18.360 --> 02:21.535
+lend out the bee's token. It gets a token of
+its own,
+
+02:21.535 --> 02:24.949
+made for its own stamp, with a note: working
+for the bee.
+
+02:25.550 --> 02:29.171
+New helpers can appear at any moment, too.
+Each one just makes
+
+02:29.171 --> 02:32.442
+its own stamp. We tried a hundred, and every
+one got in.
+
+02:33.141 --> 02:35.970
+DPoP has limits. The seal doesn't cover the
+words
+
+02:35.970 --> 02:38.568
+in the message, so you still need
+encryption.
+
+02:38.968 --> 02:41.955
+And it proves who holds the stamp, not
+whether they're honest.
+
+02:42.555 --> 02:46.809
+It's also not automatic. In late 2026,
+neither A2A
+
+02:46.809 --> 02:51.149
+nor MCP requires it, so builders have to
+choose it.
+
+02:51.848 --> 02:56.548
+Let's put it together. The keys say who. The
+token says what's allowed. The proof
+
+02:56.548 --> 03:00.900
+ties them together, for this one trip. And
+the agent checks it, every time.
+
+03:01.500 --> 03:04.383
+So a stolen token, on its own, is just
+paper.

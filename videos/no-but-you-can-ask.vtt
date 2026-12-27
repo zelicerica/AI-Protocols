@@ -1,0 +1,185 @@
+WEBVTT
+
+00:00.700 --> 00:04.425
+First, who's who. The bee is Maya's agent.
+The flower is
+
+00:04.425 --> 00:08.017
+an AI model, and its pot is the agent that
+answers for
+
+00:08.017 --> 00:11.743
+it. Every pot has a gate. And every gate has
+a rulebook.
+
+00:12.343 --> 00:16.194
+Some jobs are safe. Reading the logs? Go
+ahead. Others need
+
+00:16.194 --> 00:19.981
+more care. Deleting old logs? Not without a
+person's okay.
+
+00:20.481 --> 00:24.512
+But many systems only know two answers: yes,
+and no. So the bee
+
+00:24.512 --> 00:28.416
+gets stuck. Or someone gives it too much
+power, just in case.
+
+00:29.115 --> 00:31.737
+What if the rulebook could say: no, but you
+can ask?
+
+00:32.338 --> 00:37.241
+That's a new part of AuthZEN. AuthZEN is an
+open standard that lets any gate ask
+
+00:37.241 --> 00:41.899
+any rulebook the same simple question: who
+wants to do what, to which thing?
+
+00:42.600 --> 00:45.307
+Let's follow one request. It takes five
+steps.
+
+00:46.006 --> 00:50.425
+Step one: ask. The bee wants to clear
+November's logs. The gate doesn't
+
+00:50.425 --> 00:55.155
+decide that. It asks the rulebook: may
+Maya's bee, clear, the November logs?
+
+00:55.856 --> 00:59.888
+Step two: no, but. The rulebook says no. And
+a no is still a no. But
+
+00:59.888 --> 01:04.099
+this one comes with a note: you may ask for
+approval, and here's where.
+
+01:04.599 --> 01:08.733
+So now there are three answers. Yes. No.
+And: no, but you can ask.
+
+01:09.433 --> 01:13.389
+Step three: the request. The gate sends a
+slip that says exactly
+
+01:13.389 --> 01:17.161
+what's wanted, and gets a number back, like
+a coat check. The
+
+01:17.161 --> 01:20.932
+bee isn't stuck. It can go and do another
+job while it waits.
+
+01:21.632 --> 01:25.798
+Step four: a person. Maya sees the request,
+and decides, yes or no.
+
+01:25.798 --> 01:30.087
+She can take a minute, or an hour. And the
+bee can't say yes for her.
+
+01:30.787 --> 01:35.480
+Step five: ask again. This is the clever
+part. Maya's yes doesn't open the
+
+01:35.480 --> 01:40.363
+gate. The gate takes her yes back to the
+rulebook, and asks the same question
+
+01:40.363 --> 01:44.802
+again. The rulebook checks everything fresh.
+Only then can it say yes.
+
+01:45.302 --> 01:49.297
+Why check twice? Because things change. Her
+yes may have run out. The
+
+01:49.297 --> 01:53.176
+rules may be different now. Or it may not
+match what she agreed to.
+
+01:53.876 --> 01:57.649
+We built this with our own agents. The bee
+asked to clear fifty
+
+01:57.649 --> 02:01.363
+old lines. While it waited, it finished
+another job. Then Maya
+
+02:01.363 --> 02:04.897
+said yes, the gate asked again, and the
+lines were cleared.
+
+02:05.397 --> 02:08.956
+Then we tried to cheat. The bee tried to
+approve itself.
+
+02:08.956 --> 02:12.515
+It used a yes for November to clear
+December. It made up
+
+02:12.515 --> 02:15.628
+a yes. It used one that had run out. All
+refused.
+
+02:16.128 --> 02:19.181
+And once, we locked the logs after Maya had
+said yes.
+
+02:19.181 --> 02:22.118
+The second look caught it, and nothing was
+deleted.
+
+02:22.818 --> 02:27.324
+That's why this suits teams of agents. They
+can work for hours with nobody
+
+02:27.324 --> 02:31.951
+watching. Now they can stop at the right
+moment, ask a person, and carry on.
+
+02:32.651 --> 02:37.128
+It has limits. The standard carries the
+question and the answer. It doesn't
+
+02:37.128 --> 02:41.605
+decide what's on Maya's screen. And that
+matters. Researchers found that if
+
+02:41.605 --> 02:45.842
+a screen hides part of a request, a person
+can approve the wrong thing.
+
+02:46.342 --> 02:49.387
+And if she's asked too often, she may start
+clicking yes
+
+02:49.387 --> 02:52.215
+without looking. So save it for what really
+matters.
+
+02:52.914 --> 02:57.155
+The main AuthZEN standard was finished in
+January 2026. This
+
+02:57.155 --> 03:01.466
+approval part is still a draft, from
+December the eighteenth.
+
+03:02.165 --> 03:05.742
+So: the gate asks. The rulebook answers. A
+person decides
+
+03:05.742 --> 03:09.382
+the hard ones. And the rulebook always gets
+the last look.
+
+03:09.981 --> 03:12.957
+Sometimes the best answer is: no, but you
+can ask.
