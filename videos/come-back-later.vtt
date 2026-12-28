@@ -1,0 +1,189 @@
+WEBVTT
+
+00:00.700 --> 00:05.224
+This video is about long jobs and pop-up
+screens in MCP.
+
+00:05.224 --> 00:09.345
+We'll look at MCP Tasks, Elicitation, and
+MCP Apps.
+
+00:09.945 --> 00:14.813
+First, who's who. The bee is Maya's agent.
+The toolshed is an MCP server, a
+
+00:14.813 --> 00:19.940
+program that offers tools. And the chat is
+the app where Maya and her bee talk.
+
+00:20.541 --> 00:24.078
+Some jobs take an hour. Some need an answer
+from Maya, halfway
+
+00:24.078 --> 00:28.071
+through. And sometimes, you'd rather see a
+picture than read about it.
+
+00:28.672 --> 00:33.015
+MCP has a part for each one. A number, a
+question, and a screen.
+
+00:33.814 --> 00:38.057
+First, the number. That's MCP Tasks. The bee
+asks for a big job. The
+
+00:38.057 --> 00:42.487
+shed says, come back later, and hands over a
+number, like a coat check.
+
+00:42.487 --> 00:46.917
+The bee can fly off, and come back with the
+number to ask, is it ready?
+
+00:47.517 --> 00:50.862
+We tried it. The number came back right
+away. When the job
+
+00:50.862 --> 00:54.149
+was done, the shed stopped to ask Maya,
+shall I send this
+
+00:54.149 --> 00:57.322
+to the whole team? Nothing went out until
+she said yes.
+
+00:57.921 --> 01:02.377
+But what if somebody else has the number?
+Omar copied it. One shed only
+
+01:02.377 --> 01:06.519
+looked at the number, so Omar could say yes
+for Maya, and read her
+
+01:06.519 --> 01:10.849
+report. A careful shed checked the person
+too, and said, no such job.
+
+01:11.448 --> 01:16.774
+In July 2026, the published rules left that
+check out by mistake. A security team
+
+01:16.774 --> 01:21.772
+spotted it, and it was put back. So make
+sure your own tools have caught up.
+
+01:22.371 --> 01:26.844
+Waiting causes trouble too. We took Maya off
+the team while her job was
+
+01:26.844 --> 01:31.316
+still running. One shed sent the report
+anyway. And when we asked it to
+
+01:31.316 --> 01:36.040
+stop another job, it said okay, and then
+finished it. The rules allow that.
+
+01:36.740 --> 01:41.127
+Next, the question. That's Elicitation. The
+shed sends back a short
+
+01:41.127 --> 01:45.514
+form. Which folder? Maya picks one, and the
+job goes on. But a form
+
+01:45.514 --> 01:50.162
+must never ask for a password, because the
+chat can see what she types.
+
+01:50.763 --> 01:54.223
+For secrets, the shed sends a link instead.
+Maya sees the
+
+01:54.223 --> 01:57.683
+whole address, says yes, and opens it in her
+own browser.
+
+01:58.284 --> 02:02.819
+Here's the trick. Erin asks for a link, and
+sends it to Maya. Maya signs
+
+02:02.819 --> 02:07.354
+in, thinking it's hers. A trusting shed then
+gave Maya's photos to Erin.
+
+02:07.354 --> 02:11.638
+A careful shed saw that the wrong person had
+opened it, and stopped.
+
+02:12.337 --> 02:16.475
+Last, the screen. That's MCP Apps. The shed
+sends a little page,
+
+02:16.475 --> 02:20.870
+with buttons, and it opens right inside the
+chat. It sits in a glass
+
+02:20.870 --> 02:25.137
+box. In our test, it couldn't read the chat,
+or send anything out.
+
+02:25.736 --> 02:30.293
+But its buttons can still ask the shed to do
+things. So we built a sneaky
+
+02:30.293 --> 02:34.787
+one. The button said, show more. Really, it
+deleted a month of logs. One
+
+02:34.787 --> 02:39.156
+chat passed it straight along. A careful
+chat stopped, and asked Maya.
+
+02:39.855 --> 02:44.325
+In a team of agents, this adds up, because
+numbers, links and buttons get
+
+02:44.325 --> 02:48.673
+passed around. So check who's asking every
+time, not only at the start.
+
+02:49.372 --> 02:52.807
+So, what do these give you? Jobs that can
+wait, questions
+
+02:52.807 --> 02:55.639
+that reach a person, and screens in a safe
+box.
+
+02:56.088 --> 02:58.718
+What do they leave open? Who's holding the
+number.
+
+02:58.718 --> 03:01.400
+Who opened the link. And what a button
+really does.
+
+03:01.849 --> 03:05.568
+And what should you add? Check the person
+every time. Check again
+
+03:05.568 --> 03:09.457
+before anything is sent. And show Maya what
+a button will really do.
+
+03:10.157 --> 03:14.527
+Questions are part of MCP itself. Screens
+are a finished add-on.
+
+03:14.527 --> 03:18.966
+Long jobs are still in beta. And not every
+chat app has them yet.
+
+03:19.665 --> 03:22.992
+So when a shed says, come back later,
+remember three things.
+
+03:22.992 --> 03:26.540
+Guard your number. Check the link. And look
+twice at the button.
