@@ -41,6 +41,7 @@ Short videos explain one protocol at a time. Each one tests the protocol with wo
 | [Calling Cards](https://zelicerica.github.io/AI-Protocols/#film-calling-cards) | A2A and Agent Cards | 4:36 |
 | [The Name Tag and the Ticket](https://zelicerica.github.io/AI-Protocols/#film-the-name-tag-and-the-ticket) | OpenID Connect, OAuth and PKCE | 3:11 |
 | [The Wax Seal](https://zelicerica.github.io/AI-Protocols/#film-the-wax-seal) | DPoP | 3:08 |
+| [Pass It On](https://zelicerica.github.io/AI-Protocols/#film-pass-it-on) | OAuth Token Exchange, Transaction Tokens and Identity Chaining | 3:18 |
 | [A Letter of Introduction](https://zelicerica.github.io/AI-Protocols/#film-a-letter-of-introduction) | ID-JAG | 3:55 |
 | [An ID Card for Every Bee](https://zelicerica.github.io/AI-Protocols/#film-an-id-card-for-every-bee) | SPIFFE and SPIRE | 4:36 |
 | [No, But You Can Ask](https://zelicerica.github.io/AI-Protocols/#film-no-but-you-can-ask) | AuthZEN AARP | 3:17 |
