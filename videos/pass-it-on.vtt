@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00.700 --> 00:05.064
+This video is about how one agent passes
+work to another. We'll look
+
+00:05.064 --> 00:09.365
+at OAuth Token Exchange, Transaction Tokens,
+and Identity Chaining.
+
+00:09.964 --> 00:13.394
+First, who's who. Bee One is Maya's agent.
+Bee Two is a
+
+00:13.394 --> 00:16.824
+helper that Bee One calls in. And the ticket
+desk is an
+
+00:16.824 --> 00:20.379
+authorization server, the program that hands
+out tickets.
+
+00:20.978 --> 00:25.414
+Maya asks for a report, and Bee One needs
+some help. The quick way is to
+
+00:25.414 --> 00:30.095
+lend Bee Two its own ticket. But then Bee
+Two can do everything Bee One can.
+
+00:30.095 --> 00:34.591
+When we tried it, Bee Two deleted a log, and
+the log book blamed Bee One.
+
+00:35.192 --> 00:39.670
+There are three better ways to pass work on.
+A swap, a job slip, and a letter.
+
+00:40.470 --> 00:44.796
+First, the swap. That's Token Exchange. Bee
+One goes to the desk, and
+
+00:44.796 --> 00:49.372
+swaps its ticket for a new one. The new
+ticket says, for Maya, carried by
+
+00:49.372 --> 00:53.823
+Bee Two, reading only. Now Bee Two can read
+the logs, and nothing else.
+
+00:54.423 --> 00:58.494
+But the standard doesn't say the new ticket
+has to be smaller. One of
+
+00:58.494 --> 01:02.446
+our desks only checked what Maya is allowed
+to do. So Bee Two asked
+
+01:02.446 --> 01:06.516
+for more, and got a ticket that could
+delete. A careful desk said no.
+
+01:07.117 --> 01:11.661
+The ticket also lists who passed the job
+along. That list is history, not
+
+01:11.661 --> 01:16.331
+permission. One shed saw Bee One's name on
+it, and let Bee Two do something
+
+01:16.331 --> 01:21.249
+only Bee One may do. The rules say, only
+look at who's carrying the ticket now.
+
+01:21.950 --> 01:26.435
+Next, the job slip. That's a Transaction
+Token. Inside one company, a
+
+01:26.435 --> 01:30.791
+single job can visit lots of sheds. So the
+desk writes a slip, with
+
+01:30.791 --> 01:35.472
+Maya's name and a job number. The same slip
+goes from shed to shed. It's
+
+01:35.472 --> 01:40.023
+signed, so any change would show, and it
+runs out in minutes, or less.
+
+01:40.623 --> 01:44.247
+But a slip isn't an ID. Omar made a copy of
+ours. A trusting
+
+01:44.247 --> 01:47.690
+shed looked at the slip, and gave him the
+logs. A careful
+
+01:47.690 --> 01:51.194
+shed asked, who's handing me this? And it
+turned him away.
+
+01:51.894 --> 01:55.914
+Last, the letter. That's Identity Chaining,
+and it's for working with
+
+01:55.914 --> 01:59.702
+another company. Maya's desk writes a letter
+to their desk. Their
+
+01:59.702 --> 02:03.664
+desk checks it, and gives out its own
+ticket, with its own rules. We
+
+02:03.664 --> 02:07.161
+asked to read and change some photos. They
+only let us read.
+
+02:07.760 --> 02:11.780
+Every letter has an address on it, and that
+matters. We took one to
+
+02:11.780 --> 02:15.739
+the wrong company's desk, and a careless
+desk accepted it. Another
+
+02:15.739 --> 02:19.639
+let us use the same letter twice. The
+careful desks refused both.
+
+02:20.338 --> 02:24.490
+So what happens when Maya loses her access?
+Our desk stopped giving
+
+02:24.490 --> 02:28.580
+out new tickets right away. But the tickets
+already out there kept
+
+02:28.580 --> 02:32.670
+working, until they expired. In a long line
+of bees, that adds up.
+
+02:33.370 --> 02:37.329
+So, what do these give you? A ticket that
+shows who's carrying it, a
+
+02:37.329 --> 02:41.173
+slip that follows the job, and a letter
+another company can check.
+
+02:41.622 --> 02:45.162
+What do they leave open? Whether the ticket
+gets smaller, who's
+
+02:45.162 --> 02:48.532
+really holding the slip, and how fast a no
+reaches everyone.
+
+02:48.983 --> 02:52.368
+And what should you add? Make every swap
+smaller. Check who's
+
+02:52.368 --> 02:55.587
+carrying it, every time. And make everything
+run out soon.
+
+02:56.288 --> 03:01.826
+Token Exchange has been a standard since
+2020. Identity Chaining became
+
+03:01.826 --> 03:07.443
+one this month, December 2026. And
+Transaction Tokens are still a draft.
+
+03:08.144 --> 03:10.876
+So when one bee sends another bee, don't
+lend your
+
+03:10.876 --> 03:13.828
+ticket. Swap it, shrink it, and make sure it
+runs out.
