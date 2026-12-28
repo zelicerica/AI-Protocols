@@ -1,0 +1,180 @@
+WEBVTT
+
+00:00.700 --> 00:05.434
+This video is about MCP when nobody's
+watching. We'll look at Enterprise-
+
+00:05.434 --> 00:10.364
+Managed Authorization, Client Credentials,
+and Workload Identity Federation.
+
+00:10.964 --> 00:15.956
+First, who's who. The bee is an AI agent.
+The toolshed is an MCP server,
+
+00:15.956 --> 00:20.809
+a program that offers tools. And Maya is the
+person the bee works for.
+
+00:21.410 --> 00:24.618
+Usually, Maya signs in, and says yes. But
+what about a
+
+00:24.618 --> 00:27.766
+bee that works at night? Or a thousand bees
+that each
+
+00:27.766 --> 00:30.975
+work for a minute? Nobody's there to press
+the button.
+
+00:31.675 --> 00:32.813
+There are three answers.
+
+00:33.612 --> 00:38.388
+Answer one: the company says yes. That's
+Enterprise-Managed Authorization. The
+
+00:38.388 --> 00:43.287
+company keeps a list of approved sheds. Maya
+signs in once, in the morning. Then
+
+00:43.287 --> 00:48.063
+the company writes a letter for each shed,
+and the bee trades it for a ticket.
+
+00:48.662 --> 00:52.409
+We tried it with two sheds. One sign-in, and
+no extra screens
+
+00:52.409 --> 00:55.786
+for Maya. A shed that wasn't on the list got
+no letter.
+
+00:56.387 --> 00:59.727
+But notice what changed. The company said
+yes, not Maya.
+
+00:59.727 --> 01:03.186
+And when the company switched her off, new
+letters stopped
+
+01:03.186 --> 01:06.646
+right away. The old ticket kept working,
+until it ran out.
+
+01:07.346 --> 01:10.641
+Answer two: the bee signs in as itself.
+That's Client
+
+01:10.641 --> 01:14.124
+Credentials. The night bee has its own name,
+and its own
+
+01:14.124 --> 01:17.669
+stamp. It signs a short note, and trades it
+for a ticket.
+
+01:18.269 --> 01:22.395
+The name really matters. When our night bee
+borrowed Maya's ticket, it
+
+01:22.395 --> 01:26.640
+could open the payroll book. And the shed's
+diary said Maya did it. With
+
+01:26.640 --> 01:31.062
+its own ticket, it could only read the logs.
+And the diary said, night bee.
+
+01:31.662 --> 01:35.208
+Some bees use a password instead of a stamp.
+That's allowed,
+
+01:35.208 --> 01:38.576
+but it's risky. Our thief copied the
+password, and walked
+
+01:38.576 --> 01:42.241
+right in. A copied note stopped working as
+soon as it ran out.
+
+01:42.941 --> 01:46.644
+Answer three: the hive vouches for its bees.
+That's Workload
+
+01:46.644 --> 01:50.718
+Identity Federation. A hive can make
+thousands of bees, and nobody
+
+01:50.718 --> 01:54.793
+wants to add them all to a list. So the shed
+trusts the hive. Each
+
+01:54.793 --> 01:58.929
+new bee brings a note, signed by the hive,
+with its own name on it.
+
+01:59.528 --> 02:03.163
+We made five new bees. All five got in, and
+nobody had to
+
+02:03.163 --> 02:06.924
+add them to a list. A bee from a fake hive
+was turned away.
+
+02:07.525 --> 02:11.471
+But here's the trap. Our hive makes test
+bees too. One shed only
+
+02:11.471 --> 02:15.602
+checked the hive, and it let a test bee in.
+A careful shed read the
+
+02:15.602 --> 02:19.549
+name as well, and said no. So trust the
+hive, but check the bee.
+
+02:20.248 --> 02:24.587
+This matters even more in teams, when agents
+start other agents. Give
+
+02:24.587 --> 02:28.737
+every bee its own name, and put a person's
+name next to every job.
+
+02:29.437 --> 02:32.781
+So, what do these prove? Who's asking, and
+who vouched for them.
+
+02:33.230 --> 02:37.146
+What do they leave open? Whether the job is
+a good idea. With nobody
+
+02:37.146 --> 02:40.831
+watching, a tricked bee can still do
+anything its ticket allows.
+
+02:41.282 --> 02:44.578
+And what should you add? Small rights.
+Tickets that run out
+
+02:44.578 --> 02:47.986
+soon. And a person who gets the call if
+something goes wrong.
+
+02:48.687 --> 02:52.958
+The first two are finished parts of MCP. But
+the letter in answer one
+
+02:52.958 --> 02:57.106
+is still a draft. And the hive's note is
+still an early experiment.
+
+02:57.806 --> 03:00.924
+So before a bee works alone, ask three
+questions. Who
+
+03:00.924 --> 03:03.806
+sent it? What can it open? And who gets the
+call?
