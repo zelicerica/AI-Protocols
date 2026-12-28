@@ -1,209 +1,231 @@
 WEBVTT
 
-00:00.700 --> 00:05.087
+00:00.700 --> 00:04.974
 This video is about saying yes on another
 phone. We'll look at OAuth
 
-00:05.087 --> 00:09.153
-device sign-in, CIBA, step-up, and Rich
-Authorization Requests.
+00:04.974 --> 00:09.122
+device sign-in and CIBA, and how each one
+gets tricked. Then we'll
 
-00:09.753 --> 00:13.744
+00:09.122 --> 00:13.460
+lock them down, with passkeys, Rich
+Authorization Requests, and DPoP.
+
+00:14.060 --> 00:18.051
 First, who's who. The bee is Maya's agent,
 on a computer with no
 
-00:13.744 --> 00:17.860
+00:18.051 --> 00:22.167
 web browser. The desk is an authorization
 server, the program that
 
-00:17.860 --> 00:21.914
+00:22.167 --> 00:26.220
 hands out tickets. And Maya has her phone,
 where she can sign in.
 
-00:22.513 --> 00:25.990
-The bee needs a ticket to read Maya's logs.
-But it can't
+00:26.821 --> 00:30.018
+The bee needs a ticket to send Maya's
+report. But it
 
-00:25.990 --> 00:29.218
-open a sign-in page, and it should never ask
-for her
+00:30.018 --> 00:33.339
+can't open a sign-in page, and it should
+never ask for
 
-00:29.218 --> 00:32.508
-password. So the yes has to come from
+00:33.339 --> 00:36.844
+her password. So the yes has to come from
 another device.
 
-00:33.107 --> 00:37.253
-There are three things to get right. The
-code, the call, and the exact yes.
+00:37.445 --> 00:40.989
+One way is a code. That's device sign-in.
+The bee shows
 
-00:38.054 --> 00:41.517
-First, the code. That's device sign-in. The
-bee shows a
-
-00:41.517 --> 00:44.791
-short code. Maya types it in on her phone,
+00:40.989 --> 00:44.469
+a short code. Maya types it in on her phone,
 signs in,
 
-00:44.791 --> 00:48.129
+00:44.469 --> 00:47.884
 and says yes. A moment later, the bee has
 its ticket.
 
-00:48.728 --> 00:53.724
+00:48.484 --> 00:52.622
 But here's the trick. Erin starts a sign-in
-on her own computer, and sends Maya
+on her own computer,
 
-00:53.724 --> 00:58.720
-the code. The page is real, and so is the
-sign-in. Maya types the code, and now
+00:52.622 --> 00:56.824
+and sends Maya the code. The page is real,
+and so is the sign-in.
 
-00:58.720 --> 01:03.337
-Erin's computer has Maya's ticket. In our
-test, it worked the first time.
+00:56.824 --> 01:00.898
+Maya types the code, and now Erin's computer
+has Maya's ticket.
 
-01:03.936 --> 01:08.772
+01:01.497 --> 01:06.417
 This really happens. In 2026, a crime
 service called EvilTokens used
 
-01:08.772 --> 01:13.679
+01:06.417 --> 01:11.409
 this trick. It was linked to more than
 twelve thousand email inboxes.
 
-01:13.679 --> 01:18.728
-Even passkeys don't stop it, because Maya
-really is the one signing in.
+01:12.010 --> 01:16.926
+So a company can switch device codes off.
+The code still shows up, but Maya's
 
-01:19.328 --> 01:23.472
-A careful desk asks, is this your device,
-and did you start this? And
+01:16.926 --> 01:21.396
+yes gets refused, and the bee gets no
+ticket. It needs another way in.
 
-01:23.472 --> 01:27.798
-when the two devices were in different
-places, our careful desk said no.
+01:22.096 --> 01:25.544
+Another way is a call. That's CIBA. The bee
+asks the desk,
 
-01:28.498 --> 01:33.054
-A company can also switch device codes off.
-The code still shows up, but
+01:25.544 --> 01:28.933
+and the desk rings Maya's phone. There's no
+code to type.
 
-01:33.054 --> 01:37.736
-Maya's yes gets refused, so the bee gets no
-ticket. So plan another way in
+01:29.534 --> 01:33.765
+But Erin can use this one too. She opens the
+real app, and types
 
-01:37.736 --> 01:42.483
-for the bee, like a normal browser sign-in,
-or the call we'll look at next.
+01:33.765 --> 01:37.996
+in Maya's name. Maya's phone rings, with a
+real request. If Maya
 
-01:43.183 --> 01:47.164
-Next, the call. That's CIBA. The bee asks
-the desk, and the desk
+01:37.996 --> 01:41.831
+taps yes, Erin gets Maya's ticket. In our
+test, it worked.
 
-01:47.164 --> 01:51.084
-rings Maya's phone. There's no code to type.
-But a pushy caller
+01:42.430 --> 01:45.709
+A secret number helps a little. But when
+Erin talked Maya
 
-01:51.084 --> 01:54.941
-could ring again and again, until she says
-yes just to make it
+01:45.709 --> 01:48.700
+out of her number, even our careful desk let
+her in.
 
-01:54.941 --> 01:58.674
-stop. We asked twelve times, and one desk
-rang twelve times.
+01:49.400 --> 01:53.865
+So here's the proper way. Five locks, and
+you can use every one of them today.
 
-01:59.275 --> 02:02.930
-A careful desk wanted a secret number that
-only Maya knows,
+01:54.566 --> 01:58.939
+Lock one. Sign in first. Maya signs in to
+the bee's app herself, in a
 
-02:02.930 --> 02:06.462
-and it stopped after three rings. It also
-showed the same
+01:58.939 --> 02:03.503
+browser, with a passkey. A passkey won't
+work on a fake page. And if she
 
-02:06.462 --> 02:10.056
-words on both screens, so she knew which
-request was hers.
+02:03.503 --> 02:08.067
+signs in with her phone, it checks that both
+devices are close together.
 
-02:10.757 --> 02:15.139
-Last, the exact yes. Maya agreed to send the
-June report to her team.
+02:08.667 --> 02:11.848
+Lock two. Prove it before you ring. The app
+must show
 
-02:15.139 --> 02:19.395
-With a Rich Authorization Request, the
-ticket says exactly that. So
+02:11.848 --> 02:15.390
+Maya's sign-in, and sign the request with
+its own key. This
 
-02:19.395 --> 02:23.586
-when the bee tried to send it to everyone, a
-careful shed said no.
+02:15.390 --> 02:18.752
+time, when Erin typed Maya's name, the phone
+never rang.
 
-02:24.187 --> 02:27.709
-A yes gets old, too. That's what step-up is
-for. A sign-
+02:19.352 --> 02:23.445
+Lock three. Ask for one exact thing. Send
+the June report to my
 
-02:27.709 --> 02:31.105
-in from two hours ago was fine for reading.
-But before
+02:23.445 --> 02:27.343
+team. When the bee changed it to everyone,
+the shed said no.
 
-02:31.105 --> 02:34.691
-sending anything, the careful shed asked for
-a fresh one.
+02:27.343 --> 02:31.177
+And if Maya's sign-in is old, step-up asks
+for a fresh one.
 
-02:35.390 --> 02:39.155
-And keep the ticket away from strangers. An
-ordinary ticket
+02:31.776 --> 02:35.640
+And check every word. A careless desk let
+the bee ask for more,
 
-02:39.155 --> 02:43.111
-works for whoever holds it. We sent one to a
-fake shed, and it
+02:35.640 --> 02:39.442
+after Maya said yes. A careful one refuses
+anything extra. The
 
-02:43.111 --> 02:47.067
-used the ticket at the real one. DPoP fixes
-that, by tying the
+02:39.442 --> 02:43.183
+request should also go straight from the app
+to the desk, and
 
-02:47.067 --> 02:51.151
-ticket to the bee's own key. Our video, The
-Wax Seal, shows how.
+02:43.183 --> 02:46.985
+never inside a web address, where it can be
+changed or logged.
 
-02:51.850 --> 02:55.915
-Now picture ten bees, all asking Maya for a
-yes. Soon she'll stop
+02:47.585 --> 02:51.085
+Lock four. Tie the ticket to the bee's own
+key, with DPoP.
 
-02:55.915 --> 03:00.230
-reading, and just tap. So save the questions
-for what really matters.
+02:51.085 --> 02:54.887
+Erin's copy was useless. And let the ticket
+run out in minutes.
 
-03:00.931 --> 03:03.674
+02:55.486 --> 02:59.211
+Lock five. Be ready to stop. When Maya
+signed out, the desk told
+
+02:59.211 --> 03:02.704
+the shed. New calls stopped, and the old
+ticket stopped too.
+
+03:03.403 --> 03:06.651
+What can still go wrong? If a thief takes
+over the app
+
+03:06.651 --> 03:09.959
+itself, it can still ring. And if Maya taps
+yes, it's a
+
+03:09.959 --> 03:13.328
+real yes. So save the questions for what
+really matters.
+
+03:14.028 --> 03:16.831
 So, what do these give you? A yes from the
 right
 
-03:03.674 --> 03:06.703
-person, with no password shared, for one
-exact thing.
+03:16.831 --> 03:19.985
+person, for one exact thing, that nobody
+else can use.
 
-03:07.152 --> 03:09.558
-What do they leave open? Who really started
-the
+03:20.435 --> 03:22.722
+What do they leave open? A hacked app, and
 
-03:09.558 --> 03:12.219
-request, and whether Maya read it before she
-tapped.
+03:22.722 --> 03:24.793
+a tired Maya who taps without reading.
 
-03:12.669 --> 03:16.959
-And what should you add? Only type in a code
-if you started the sign-in
+03:25.242 --> 03:28.936
+And what should you add? Start with a
+passkey sign-in, never with
 
-03:16.959 --> 03:21.188
-yourself. Make codes run out fast. And limit
-how often anyone can ask.
+03:28.936 --> 03:32.402
+a typed name. And only say yes to something
+you just started.
 
-03:21.889 --> 03:27.370
-All four are finished standards. In August
-2026, the internet standards group
+03:33.103 --> 03:38.082
+All of these are finished standards. A
+safety guide from August 2026
 
-03:27.370 --> 03:33.135
-added a safety guide. Its advice is to avoid
-device codes for anything sensitive.
+03:38.082 --> 03:42.770
+ranks the choices. First, a passkey that
+checks both devices are
 
-03:33.836 --> 03:37.239
-So when a code or a question pops up, stop
-and ask. Is
+03:42.770 --> 03:47.749
+close together. Second, a call to the phone.
+And last, a typed code.
 
-03:37.239 --> 03:40.832
-this mine? Is it what I want? If you're not
-sure, say no.
+03:48.449 --> 03:51.509
+So when a question pops up, stop and ask. Is
+this
+
+03:51.509 --> 03:54.756
+mine? Is it what I want? If you're not sure,
+say no.
