@@ -1,0 +1,273 @@
+WEBVTT
+
+00:00.700 --> 00:03.332
+One request, three jobs. Check last night's
+
+00:03.332 --> 00:05.843
+logs, sort the messages, and write a jig.
+
+00:06.192 --> 00:08.726
+No flower here can do all three, but each is
+
+00:08.726 --> 00:11.202
+good at one. So how do they work as a team?
+
+00:11.653 --> 00:16.270
+That's the puzzle of multi-agent AI. An
+agent is a program that takes a goal
+
+00:16.270 --> 00:20.948
+and works on it. Often, they're built by
+different people, in different ways.
+
+00:21.297 --> 00:24.516
+Wire up six by hand, and you need fifteen
+connections.
+
+00:24.516 --> 00:27.257
+With one shared language, each learns it
+once.
+
+00:27.608 --> 00:32.167
+That language is A2A: agent to agent. Google
+introduced it in
+
+00:32.167 --> 00:37.100
+2025. Today it's an open standard, hosted by
+the Linux Foundation.
+
+00:37.600 --> 00:41.505
+It starts with a card. Each agent publishes
+a small file that says
+
+00:41.505 --> 00:45.290
+who it is, what it can do, where to find it,
+and how to sign in.
+
+00:45.591 --> 00:47.594
+This is a real one, from our own test.
+
+00:48.094 --> 00:51.716
+Next, a message. A quick question can get a
+quick reply. A
+
+00:51.716 --> 00:55.213
+bigger job becomes a task, with a status you
+can follow.
+
+00:55.514 --> 00:59.320
+Submitted. Working. Completed. Or failed,
+canceled, rejected.
+
+00:59.670 --> 01:02.864
+The thoughtful one is input required. The
+agent stops,
+
+01:02.864 --> 01:05.820
+asks a question, then picks the same task
+back up.
+
+01:06.271 --> 01:10.942
+Long job? The agent can stream its progress,
+or send a note when something
+
+01:10.942 --> 01:16.055
+changes. Finished work comes back as an
+artifact: a document, a picture, or data.
+
+01:16.506 --> 01:19.722
+Notice what stays private. Agents share
+messages and
+
+01:19.722 --> 01:22.938
+results, not their memory, tools, or inner
+workings.
+
+01:23.287 --> 01:26.363
+A sister standard, MCP, connects an agent to
+
+01:26.363 --> 01:29.509
+its tools. A2A connects agents to each
+other.
+
+01:30.009 --> 01:33.508
+So we tried it. We turned three of our own
+tiny models
+
+01:33.508 --> 01:36.944
+into separate agents, joined by the official
+A2A kit.
+
+01:37.293 --> 01:40.475
+The log checker caught eleven of twelve real
+alerts,
+
+01:40.475 --> 01:43.779
+with seven false alarms. The sorter found
+all six junk
+
+01:43.779 --> 01:47.022
+texts. And the tune writer stopped to ask:
+which key?
+
+01:47.322 --> 01:48.977
+We said G. It wrote this.
+
+01:53.876 --> 01:58.310
+The whole team took about three seconds, as
+long as the slowest job. A bare
+
+01:58.310 --> 02:02.625
+back-and-forth took about three thousandths
+of a second, on one computer.
+
+02:03.125 --> 02:06.545
+So who gets in? A2A isn't OAuth, and it
+isn't a sign-in
+
+02:06.545 --> 02:10.090
+system of its own. It uses the locks the web
+already has.
+
+02:10.439 --> 02:14.257
+The card says which ones an agent accepts:
+an API key, a
+
+02:14.257 --> 02:18.416
+standard web login, OAuth, OpenID Connect,
+or certificates on
+
+02:18.416 --> 02:22.643
+both sides. And in real use, the connection
+must be encrypted.
+
+02:23.092 --> 02:26.616
+Take OAuth. The bee reads the card, visits a
+separate sign-
+
+02:26.616 --> 02:29.960
+in service, and comes back with a pass,
+usually a bearer
+
+02:29.960 --> 02:33.365
+token. It has a time limit, and a list of
+what it allows.
+
+02:33.664 --> 02:36.066
+The bee shows that pass with every request,
+
+02:36.066 --> 02:38.356
+and the agent has to check it every time.
+
+02:38.806 --> 02:42.827
+We put this on our log checker. No pass, a
+forged pass, an expired
+
+02:42.827 --> 02:46.847
+pass: all turned away. So was a real pass
+for a different job. The
+
+02:46.847 --> 02:50.623
+right one got in, and the answer came back
+the same as before.
+
+02:51.074 --> 02:54.801
+What about encryption? We put a listener on
+the line between the bee
+
+02:54.801 --> 02:58.475
+and the agent. Without encryption,
+everything still worked, but the
+
+02:58.475 --> 03:02.203
+listener could read the messages, and a copy
+of the pass got in too.
+
+03:02.552 --> 03:05.234
+With encryption on, all it saw was scrambled
+data.
+
+03:05.683 --> 03:10.472
+You don't switch that on inside A2A. You set
+it up on the web server: get
+
+03:10.472 --> 03:14.997
+a certificate, turn on HTTPS, and put the
+secure address on the card.
+
+03:15.348 --> 03:17.783
+And keep certificate checks on. When a fake
+
+03:17.783 --> 03:20.218
+agent answered, the bee refused to connect.
+
+03:20.669 --> 03:23.775
+If an agent needs permission partway
+through, the task
+
+03:23.775 --> 03:26.593
+can pause at auth required, until that's
+settled.
+
+03:26.943 --> 03:30.961
+But who gets which pass? A2A leaves that to
+whoever runs the agent.
+
+03:31.461 --> 03:34.641
+Now, a caution. Some orchids dress up as a
+bee, just
+
+03:34.641 --> 03:37.698
+to fool a visitor. A card is a claim, not a
+proof.
+
+03:38.048 --> 03:42.482
+We made a fake card that claimed every
+skill. Our simple matcher fell for
+
+03:42.482 --> 03:46.673
+it, all three times. Big models can be
+swayed too. In one study, just
+
+03:46.673 --> 03:50.865
+repeating a card's description got it picked
+about nine times in ten.
+
+03:51.215 --> 03:54.974
+Cards can be signed, but that's optional,
+and a signature shows who
+
+03:54.974 --> 03:59.014
+wrote it, not whether it's true. So check
+who you're dealing with, limit
+
+03:59.014 --> 04:02.774
+what each agent can do, and keep a person
+involved when it matters.
+
+04:03.274 --> 04:08.149
+Over a hundred and fifty organizations say
+they support A2A. Everyday use is
+
+04:08.149 --> 04:13.217
+harder to measure, and for many projects,
+one agent with good tools is simpler.
+
+04:13.567 --> 04:17.871
+It could shine across boundaries. A shop's
+agent asking a supplier's.
+
+04:17.871 --> 04:21.427
+Or small private models at home, each doing
+one job well.
+
+04:21.927 --> 04:26.091
+A2A doesn't make an agent smarter. It gives
+it good manners. Introduce
+
+04:26.091 --> 04:30.494
+yourself. Say what you can do. Ask when
+you're unsure. Hand back the work.
+
+04:30.843 --> 04:32.319
+Who to trust is still up to us.

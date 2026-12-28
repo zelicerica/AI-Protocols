@@ -1,0 +1,240 @@
+WEBVTT
+
+00:00.700 --> 00:05.657
+First, who's who. This is Maya. The bee is
+her agent, out running errands. A
+
+00:05.657 --> 00:10.875
+flower is an AI model, and the pot it grows
+in is the agent that answers for it.
+
+00:11.474 --> 00:15.160
+Maya's bee needs things from different
+gardens. One checks her
+
+00:15.160 --> 00:18.786
+logs. Another writes her reports. Each
+belongs to a different
+
+00:18.786 --> 00:21.937
+company, with its own gate, and its own
+ticket booth.
+
+00:22.437 --> 00:26.810
+The usual way, Maya has to approve every
+connection herself. One screen
+
+00:26.810 --> 00:31.491
+here, another there. And her own company
+never sees which bees got in where.
+
+00:32.191 --> 00:35.845
+ID-JAG offers another way. It's a letter of
+introduction,
+
+00:35.845 --> 00:38.857
+written by someone every garden already
+trusts.
+
+00:39.357 --> 00:42.918
+The name is short for Identity Assertion JWT
+Authorization
+
+00:42.918 --> 00:46.294
+Grant. In plain words, it's a signed note
+that says who
+
+00:46.294 --> 00:49.240
+the bee is working for, and what it may ask
+for.
+
+00:49.941 --> 00:53.353
+The trip has four stops. And along the way,
+watch for three
+
+00:53.353 --> 00:56.591
+pieces of paper: the sign-in, the letter,
+and the token.
+
+00:57.292 --> 01:01.276
+Stop one: sign in. Maya signs in once, at
+her company's front
+
+01:01.276 --> 01:05.194
+desk. The desk's real name is an identity
+provider. It knows
+
+01:05.194 --> 01:08.787
+Maya, and it knows which bees the company
+has approved.
+
+01:09.486 --> 01:13.172
+Stop two: the letter. The bee asks the desk:
+may I visit the
+
+01:13.172 --> 01:16.857
+log garden for Maya? The desk checks the
+company's rules. If
+
+01:16.857 --> 01:20.051
+the answer is yes, it writes a letter, and
+signs it.
+
+01:20.551 --> 01:23.738
+The letter says who the bee is working for,
+which bee may
+
+01:23.738 --> 01:26.926
+carry it, which garden it's for, what it may
+ask for, and
+
+01:26.926 --> 01:29.891
+when it runs out. In our test, that was five
+minutes.
+
+01:30.391 --> 01:33.529
+Why not just show Maya's sign-in to the
+garden? Because it
+
+01:33.529 --> 01:36.559
+was made for the bee, not for the garden,
+and it doesn't
+
+01:36.559 --> 01:39.697
+say what's allowed. We tried it, and the
+booth refused it.
+
+01:40.397 --> 01:44.319
+Stop three: the trade. The bee takes the
+letter to the garden's own
+
+01:44.319 --> 01:47.947
+ticket booth. The booth checks the desk's
+signature, reads the
+
+01:47.947 --> 01:51.868
+letter, and hands over a token of its own.
+Think of it as a ticket.
+
+01:52.368 --> 01:56.047
+Notice that the letter doesn't open the
+gate. Only the garden's
+
+01:56.047 --> 01:59.492
+token does. So each garden stays in charge
+of its own door.
+
+02:00.191 --> 02:03.293
+Stop four: the visit. The bee shows the
+token. The
+
+02:03.293 --> 02:06.519
+log checker does its work, and Maya gets her
+answer.
+
+02:07.019 --> 02:09.884
+For the report garden, the bee just goes
+back to the
+
+02:09.884 --> 02:12.915
+desk for a new letter. Maya doesn't have to
+do a thing.
+
+02:13.616 --> 02:16.444
+So, three papers. The sign-in is for the
+desk. The
+
+02:16.444 --> 02:19.556
+letter is for the booth. And the token is
+for the gate.
+
+02:20.256 --> 02:23.118
+We built this with our own agents. One sign-
+in,
+
+02:23.118 --> 02:26.163
+two gardens, two letters, and no approval
+screens.
+
+02:26.663 --> 02:30.034
+Then we tried to cheat. A letter for one
+garden, shown at
+
+02:30.034 --> 02:33.168
+another. A letter carried by the wrong bee.
+A changed
+
+02:33.168 --> 02:36.598
+letter, a used one, and one that had run
+out. All refused.
+
+02:37.098 --> 02:40.000
+And when the bee asked for the payroll
+garden, which the
+
+02:40.000 --> 02:42.955
+rules didn't allow, the desk never wrote a
+letter at all.
+
+02:43.655 --> 02:47.280
+That's why this suits teams of agents. The
+company sets its
+
+02:47.280 --> 02:51.027
+rules once, in one place. New bees and new
+gardens follow the
+
+02:51.027 --> 02:54.652
+same rules, and the desk can keep a record
+of every letter.
+
+02:55.252 --> 03:00.203
+It works with DPoP, too. The desk can tie a
+letter to the bee's own stamp. Then a
+
+03:00.203 --> 03:04.969
+stolen letter is no use without the matching
+seal. We tried that, and it held.
+
+03:05.669 --> 03:09.001
+It has limits. When we switched the bee off
+at the desk,
+
+03:09.001 --> 03:12.272
+new letters stopped at once. But a token it
+already had
+
+03:12.272 --> 03:15.366
+kept working until it ran out. So keep
+tokens short.
+
+03:15.866 --> 03:20.195
+The desk sees who got a letter, but not what
+the bee did inside. And every
+
+03:20.195 --> 03:24.818
+garden has to trust the same desk, so it
+suits companies better than strangers.
+
+03:25.518 --> 03:30.424
+It's also still a draft, not a finished
+standard. But it's already in use.
+
+03:30.424 --> 03:35.263
+MCP has an extension built on it. Early
+adopters include Okta, Microsoft,
+
+03:35.263 --> 03:39.506
+and Anthropic, the company behind Claude,
+which made this video.
+
+03:40.206 --> 03:44.336
+So: sign in once. Get a letter. Trade it for
+a token. Make the
+
+03:44.336 --> 03:48.598
+visit. The desk says who may go. The garden
+decides who gets in.
+
+03:49.199 --> 03:50.794
+And Maya gets on with her day.

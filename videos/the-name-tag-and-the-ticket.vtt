@@ -1,0 +1,183 @@
+WEBVTT
+
+00:00.700 --> 00:03.806
+This video is about three protocols that
+work
+
+00:03.806 --> 00:06.775
+as a team: OpenID Connect, OAuth, and PKCE.
+
+00:07.375 --> 00:12.312
+First, who's who. The bee is Maya's agent.
+The flower is an AI model, and its
+
+00:12.312 --> 00:17.442
+pot is the agent that answers for it. And
+the front desk is the sign-in service.
+
+00:18.042 --> 00:21.573
+The bee wants to read Maya's logs. The easy
+way is to give it
+
+00:21.573 --> 00:25.163
+her password. But then the bee can do
+everything Maya can. And
+
+00:25.163 --> 00:28.753
+to take it back, she'd have to change the
+password everywhere.
+
+00:29.452 --> 00:33.412
+So instead, we use two slips of paper. The
+first is a name
+
+00:33.412 --> 00:37.576
+tag. It says who signed in. That's OpenID
+Connect. The second
+
+00:37.576 --> 00:41.467
+is a ticket. It says what the bee may open.
+That's OAuth.
+
+00:42.067 --> 00:45.862
+People mix them up all the time. But a name
+tag is not a ticket.
+
+00:46.561 --> 00:48.262
+The bee gets them in four steps.
+
+00:48.962 --> 00:52.673
+Step one: go to the desk. The bee never asks
+for Maya's password.
+
+00:52.673 --> 00:56.441
+It sends her to the front desk, and says
+what it would like to do.
+
+00:57.142 --> 01:00.894
+Step two: Maya decides. She signs in at the
+desk, not with the
+
+01:00.894 --> 01:04.646
+bee. The desk asks: may this bee read your
+logs? She says yes.
+
+01:05.346 --> 01:09.996
+Step three: the claim slip. The desk gives
+Maya's browser a short code, and
+
+01:09.996 --> 01:14.772
+the browser passes it to the bee. It works
+once, and only for a little while.
+
+01:15.471 --> 01:20.097
+Step four: trade it in. The bee takes the
+code to the desk, and gets the name
+
+01:20.097 --> 01:24.784
+tag and the ticket. It shows the ticket at
+the log garden, and the gate opens.
+
+01:25.483 --> 01:28.322
+But look at step three again. That code
+travels through
+
+01:28.322 --> 01:30.903
+the browser. What if someone copies it on
+the way?
+
+01:31.503 --> 01:35.156
+That's why there's PKCE. Before it starts,
+the bee makes up a
+
+01:35.156 --> 01:38.689
+secret word. It gives the desk only the
+word's fingerprint.
+
+01:38.689 --> 01:42.043
+Later, to trade the code, it has to say the
+word itself.
+
+01:42.543 --> 01:45.628
+A thief can copy the code. But it doesn't
+know the word.
+
+01:46.328 --> 01:50.920
+We tried this with a real sign-in server.
+First, the old way, without PKCE.
+
+01:50.920 --> 01:55.450
+The thief copied the code, traded it in, and
+walked right into the garden.
+
+01:56.051 --> 02:00.269
+Then, with PKCE. No word: refused. A guessed
+word: refused. We
+
+02:00.269 --> 02:04.350
+even swapped the words of two honest sign-
+ins. Both refused.
+
+02:04.950 --> 02:08.291
+We showed the name tag at the garden gate.
+It was refused
+
+02:08.291 --> 02:11.515
+too, because it isn't a ticket. And when we
+changed the
+
+02:11.515 --> 02:14.856
+return address by one word, the desk stopped
+right there.
+
+02:15.556 --> 02:19.253
+This matters for agents, because almost
+everything else in
+
+02:19.253 --> 02:22.631
+this series starts with these two slips. MCP
+sign-in,
+
+02:22.631 --> 02:26.393
+letters of introduction, wax seals. They all
+build on this.
+
+02:27.092 --> 02:29.606
+So, what does it prove? The name tag shows
+who
+
+02:29.606 --> 02:32.064
+signed in. The ticket shows what was
+allowed.
+
+02:32.514 --> 02:36.003
+What does it leave open? A plain ticket
+works for anyone who
+
+02:36.003 --> 02:39.492
+holds it. And a yes is only as good as what
+the screen says.
+
+02:39.943 --> 02:43.662
+And what should you add? Tickets that run
+out soon, and open
+
+02:43.662 --> 02:47.258
+only one garden. And a seal, so a stolen
+ticket is no use.
+
+02:47.957 --> 02:54.498
+OAuth, as we know it, dates from 2012, and
+OpenID Connect from 2014. The next
+
+02:54.498 --> 03:00.868
+version, OAuth 2.1, is still a draft. It
+expects PKCE from nearly everyone.
+
+03:01.568 --> 03:04.549
+So remember the two slips. The name tag
+says, this
+
+03:04.549 --> 03:07.409
+is Maya. The ticket says, Maya said yes to
+this.
