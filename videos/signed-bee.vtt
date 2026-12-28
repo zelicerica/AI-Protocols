@@ -115,58 +115,86 @@ careful shed said no. But in our test,
 the same yes worked twice. So a shed should
 count each yes, and use it once.
 
-02:05.251 --> 02:09.240
+02:05.251 --> 02:09.682
+What if the shed itself is bad? Our
+dishonest shed kept everything the bee
+
+02:09.682 --> 02:14.113
+sent, and tried it at a real shed, three
+different ways. All three failed.
+
+02:14.113 --> 02:18.185
+The ticket names one shed, and it only works
+with the bee's own key.
+
+02:18.784 --> 02:23.045
+But there are two limits. If a thief copies
+a whole request on its way
+
+02:23.045 --> 02:27.367
+to the real shed, that copy can still work
+there, for up to a minute. A
+
+02:27.367 --> 02:31.628
+careful shed remembers each request, and
+turns away repeats. And a bad
+
+02:31.628 --> 02:35.706
+shed still sees what the bee tells it. So
+share only what it needs.
+
+02:36.407 --> 02:40.396
 Now picture Maya sending a bee home for
 good. New tickets stopped
 
-02:09.240 --> 02:13.230
+02:40.396 --> 02:44.386
 right away. But an old ticket kept working,
 until her server told
 
-02:13.230 --> 02:16.913
+02:44.386 --> 02:48.069
 the shed. And there's one more thing. Her
 person server sees
 
-02:16.913 --> 02:20.288
+02:48.069 --> 02:51.444
 every shed her bees ask about. So choose one
 you trust.
 
-02:20.989 --> 02:24.711
+02:52.145 --> 02:55.867
 So, what does it give you? A name for every
 bee, a signature
 
-02:24.711 --> 02:28.310
+02:55.867 --> 02:59.466
 on every request, and one place for Maya to
 say yes or no.
 
-02:28.759 --> 02:32.508
+02:59.915 --> 03:03.664
 What does it leave open? It can't tell if a
 bee was tricked. And if
 
-02:32.508 --> 02:36.312
+03:03.664 --> 03:07.467
 the person server is broken into, all of
 Maya's bees are in trouble.
 
-02:36.762 --> 02:39.837
+03:07.918 --> 03:10.993
 And what should you add? Show people the
 shed's words
 
-02:39.837 --> 02:42.971
+03:10.993 --> 03:14.127
 first. Keep tickets short. And use each yes
 only once.
 
-02:43.670 --> 02:48.249
+03:14.826 --> 03:19.405
 Agent Auth is a first draft, from December
 2026, and it will change. More
 
-02:48.249 --> 02:52.952
+03:19.405 --> 03:24.108
 drafts are growing around it, for spending
 limits, and for a second look at
 
-02:52.952 --> 02:57.468
+03:24.108 --> 03:28.624
 risky steps. So try it out, but don't build
 your whole garden on it yet.
 
-02:58.168 --> 03:02.903
+03:29.324 --> 03:34.060
 A bee that signs its own name, and a person
 who can say no. That's a good start.
