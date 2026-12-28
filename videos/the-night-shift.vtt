@@ -143,38 +143,58 @@ start other agents. Give
 every bee its own name, and put a person's
 name next to every job.
 
-02:29.437 --> 02:32.781
+02:29.437 --> 02:34.027
+So what makes them careful? A careful bee
+signs in with its own private key,
+
+02:34.027 --> 02:38.314
+not a shared password. And it asks for a
+ticket to one shed, with small
+
+02:38.314 --> 02:42.783
+rights. A careful shed checks who signed the
+ticket, who it's for, what it
+
+02:42.783 --> 02:47.372
+allows, and when it runs out. And a careful
+desk trusts one exact name, uses
+
+02:47.372 --> 02:51.418
+each note once, and ties tickets to a key,
+with DPoP or mutual TLS.
+
+02:52.117 --> 02:55.461
 So, what do these prove? Who's asking, and
 who vouched for them.
 
-02:33.230 --> 02:37.146
+02:55.911 --> 02:59.827
 What do they leave open? Whether the job is
 a good idea. With nobody
 
-02:37.146 --> 02:40.831
+02:59.827 --> 03:03.513
 watching, a tricked bee can still do
 anything its ticket allows.
 
-02:41.282 --> 02:44.578
+03:03.962 --> 03:07.259
 And what should you add? Small rights.
 Tickets that run out
 
-02:44.578 --> 02:47.986
+03:07.259 --> 03:10.668
 soon. And a person who gets the call if
 something goes wrong.
 
-02:48.687 --> 02:52.958
+03:11.367 --> 03:15.639
 The first two are finished parts of MCP. But
 the letter in answer one
 
-02:52.958 --> 02:57.106
+03:15.639 --> 03:19.787
 is still a draft. And the hive's note is
 still an early experiment.
 
-02:57.806 --> 03:00.924
+03:20.486 --> 03:23.604
 So before a bee works alone, ask three
 questions. Who
 
-03:00.924 --> 03:03.806
+03:23.604 --> 03:26.485
 sent it? What can it open? And who gets the
 call?

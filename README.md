@@ -35,16 +35,18 @@ Short videos explain one protocol at a time. Each one tests the protocol with wo
 | --- | --- | --- |
 | [The Toolshed](https://zelicerica.github.io/AI-Protocols/#film-the-toolshed) | MCP | 3:26 |
 | [A Key to the Toolshed](https://zelicerica.github.io/AI-Protocols/#film-a-key-to-the-toolshed) | MCP sign-in | 3:01 |
-| [The Night Shift](https://zelicerica.github.io/AI-Protocols/#film-the-night-shift) | Enterprise-Managed Authorization, client credentials and workload identity federation | 3:08 |
-| [Come Back Later](https://zelicerica.github.io/AI-Protocols/#film-come-back-later) | MCP Tasks, Elicitation and MCP Apps | 3:31 |
+| [The Night Shift](https://zelicerica.github.io/AI-Protocols/#film-the-night-shift) | Enterprise-Managed Authorization, client credentials and workload identity federation | 3:30 |
+| [Come Back Later](https://zelicerica.github.io/AI-Protocols/#film-come-back-later) | MCP Tasks, Elicitation and MCP Apps | 3:55 |
 | [Who Made This Tool?](https://zelicerica.github.io/AI-Protocols/#film-who-made-this-tool) | MCP Registry, Agent Skills and OWASP MCP Top 10 | 4:01 |
 | [Calling Cards](https://zelicerica.github.io/AI-Protocols/#film-calling-cards) | A2A and Agent Cards | 4:36 |
 | [The Name Tag and the Ticket](https://zelicerica.github.io/AI-Protocols/#film-the-name-tag-and-the-ticket) | OpenID Connect, OAuth and PKCE | 3:11 |
 | [The Wax Seal](https://zelicerica.github.io/AI-Protocols/#film-the-wax-seal) | DPoP | 3:08 |
-| [Pass It On](https://zelicerica.github.io/AI-Protocols/#film-pass-it-on) | OAuth Token Exchange, Transaction Tokens and Identity Chaining | 3:18 |
+| [Pass It On](https://zelicerica.github.io/AI-Protocols/#film-pass-it-on) | OAuth Token Exchange, Transaction Tokens and Identity Chaining | 3:38 |
 | [A Letter of Introduction](https://zelicerica.github.io/AI-Protocols/#film-a-letter-of-introduction) | ID-JAG | 3:55 |
+| [Is This Yours?](https://zelicerica.github.io/AI-Protocols/#film-is-this-yours) | OAuth device sign-in and CIBA, secured with passkeys, Rich Authorization Requests and DPoP | 4:16 |
 | [An ID Card for Every Bee](https://zelicerica.github.io/AI-Protocols/#film-an-id-card-for-every-bee) | SPIFFE and SPIRE | 4:36 |
 | [No, But You Can Ask](https://zelicerica.github.io/AI-Protocols/#film-no-but-you-can-ask) | AuthZEN AARP | 3:17 |
+| [Signed, Bee](https://zelicerica.github.io/AI-Protocols/#film-signed-bee) | Agent Auth (AAuth) | 3:57 |
 | [Ring the Bell](https://zelicerica.github.io/AI-Protocols/#film-ring-the-bell) | Shared Signals, CAEP and RISC | 3:31 |
 
 ## Reading the diagrams

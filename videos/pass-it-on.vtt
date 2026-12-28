@@ -140,42 +140,62 @@ already out there kept
 working, until they expired. In a long line
 of bees, that adds up.
 
-02:33.370 --> 02:37.329
+02:33.370 --> 02:37.506
+So what makes them careful? A careful bee
+proves who it is, swaps its
+
+02:37.506 --> 02:41.762
+ticket, and never lends it. A careful desk
+never makes a ticket bigger.
+
+02:41.762 --> 02:46.019
+It checks the address on each letter, and
+takes each letter once. And a
+
+02:46.019 --> 02:50.215
+careful shed wants proof of who's handing it
+over, with a signature or
+
+02:50.215 --> 02:53.693
+mutual TLS. Only that bee counts, not the
+names before it.
+
+02:54.393 --> 02:58.352
 So, what do these give you? A ticket that
 shows who's carrying it, a
 
-02:37.329 --> 02:41.173
+02:58.352 --> 03:02.195
 slip that follows the job, and a letter
 another company can check.
 
-02:41.622 --> 02:45.162
+03:02.645 --> 03:06.185
 What do they leave open? Whether the ticket
 gets smaller, who's
 
-02:45.162 --> 02:48.532
+03:06.185 --> 03:09.556
 really holding the slip, and how fast a no
 reaches everyone.
 
-02:48.983 --> 02:52.368
+03:10.007 --> 03:13.392
 And what should you add? Make every swap
 smaller. Check who's
 
-02:52.368 --> 02:55.587
+03:13.392 --> 03:16.610
 carrying it, every time. And make everything
 run out soon.
 
-02:56.288 --> 03:01.826
+03:17.311 --> 03:22.850
 Token Exchange has been a standard since
 2020. Identity Chaining became
 
-03:01.826 --> 03:07.443
+03:22.850 --> 03:28.467
 one this month, December 2026. And
 Transaction Tokens are still a draft.
 
-03:08.144 --> 03:10.876
+03:29.168 --> 03:31.900
 So when one bee sends another bee, don't
 lend your
 
-03:10.876 --> 03:13.828
+03:31.900 --> 03:34.850
 ticket. Swap it, shrink it, and make sure it
 runs out.
