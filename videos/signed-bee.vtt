@@ -159,42 +159,58 @@ person server sees
 every shed her bees ask about. So choose one
 you trust.
 
-02:52.145 --> 02:55.867
+02:52.145 --> 02:56.927
+So what makes them careful? A careful bee
+keeps its key secret, and signs every
+
+02:56.927 --> 03:01.710
+request. A careful shed checks the kind of
+ticket, who it's for, the key behind
+
+03:01.710 --> 03:06.675
+it, and the exact request. It remembers what
+it has seen, and listens for recalls.
+
+03:06.675 --> 03:11.276
+And a careful person server shows the shed's
+words, and keeps tickets short.
+
+03:11.977 --> 03:15.699
 So, what does it give you? A name for every
 bee, a signature
 
-02:55.867 --> 02:59.466
+03:15.699 --> 03:19.298
 on every request, and one place for Maya to
 say yes or no.
 
-02:59.915 --> 03:03.664
+03:19.747 --> 03:23.496
 What does it leave open? It can't tell if a
 bee was tricked. And if
 
-03:03.664 --> 03:07.467
+03:23.496 --> 03:27.300
 the person server is broken into, all of
 Maya's bees are in trouble.
 
-03:07.918 --> 03:10.993
+03:27.751 --> 03:30.825
 And what should you add? Show people the
 shed's words
 
-03:10.993 --> 03:14.127
+03:30.825 --> 03:33.959
 first. Keep tickets short. And use each yes
 only once.
 
-03:14.826 --> 03:19.405
+03:34.658 --> 03:39.237
 Agent Auth is a first draft, from December
 2026, and it will change. More
 
-03:19.405 --> 03:24.108
+03:39.237 --> 03:43.940
 drafts are growing around it, for spending
 limits, and for a second look at
 
-03:24.108 --> 03:28.624
+03:43.940 --> 03:48.456
 risky steps. So try it out, but don't build
 your whole garden on it yet.
 
-03:29.324 --> 03:34.060
+03:49.156 --> 03:53.891
 A bee that signs its own name, and a person
 who can say no. That's a good start.
