@@ -1,0 +1,172 @@
+WEBVTT
+
+00:00.700 --> 00:05.621
+This video is about Agent Auth, also written
+AAuth. It's a brand new draft
+
+00:05.621 --> 00:10.344
+that gives every AI agent its own signature,
+and a person to answer to.
+
+00:10.944 --> 00:14.957
+First, who's who. The bee is an AI agent.
+The shed is any website
+
+00:14.957 --> 00:18.909
+or tool it visits. And Maya has a person
+server. That's a helper
+
+00:18.909 --> 00:23.047
+that knows her bees, and asks her before
+they do something for her.
+
+00:23.646 --> 00:26.880
+With OAuth today, somebody usually signs the
+bee up at
+
+00:26.880 --> 00:30.293
+each shed before the first visit. But bees
+meet new sheds
+
+00:30.293 --> 00:33.765
+every day. So how can a shed trust a bee it
+has never met?
+
+00:34.365 --> 00:37.212
+Agent Auth has three parts. The bee's
+signature,
+
+00:37.212 --> 00:39.405
+Maya's yes, and the shed's own check.
+
+00:40.206 --> 00:45.356
+First, the signature. Each bee has its own
+secret key, and it signs every single
+
+00:45.356 --> 00:50.377
+request. Its badge comes from the company
+behind the bee. So our bee visited a
+
+00:50.377 --> 00:55.270
+brand new shed, with no sign-up, and the
+shed knew exactly which bee it was.
+
+00:55.869 --> 00:59.404
+And stealing doesn't help. We gave Erin's
+bee a copy of the
+
+00:59.404 --> 01:02.758
+badge, and then a copy of Maya's ticket. But
+it couldn't
+
+01:02.758 --> 01:05.992
+sign with the right key. Both times, the
+shed said no.
+
+01:06.692 --> 01:10.378
+Next, Maya's yes. The shed asks, who do you
+work for? The bee
+
+01:10.378 --> 01:14.305
+gets a note from the person server that
+names Maya. Then the shed
+
+01:14.305 --> 01:18.172
+writes down what it needs, signs it, and
+sends the bee back. Now
+
+01:18.172 --> 01:22.099
+the server asks Maya. When she says yes, the
+bee gets its ticket.
+
+01:22.700 --> 01:27.008
+But whose words does Maya see? Our bee said,
+just reading one log. The
+
+01:27.008 --> 01:31.439
+shed said, delete all June logs. One server
+showed only the bee's story,
+
+01:31.439 --> 01:35.808
+and got a yes. A careful one showed the
+shed's words too, and got a no.
+
+01:36.507 --> 01:40.979
+Last, the shed's own check. A note that
+names Maya is not permission.
+
+01:40.979 --> 01:45.515
+It only says who the bee works for. One
+careless shed took the note as
+
+01:45.515 --> 01:49.856
+a yes, and opened the door. A careful shed
+asked for a real ticket.
+
+01:50.456 --> 01:55.175
+The yes should be exact, too. Maya agreed to
+send the June report to her team.
+
+01:55.175 --> 01:59.953
+When the bee changed it to everyone, the
+careful shed said no. But in our test,
+
+01:59.953 --> 02:04.551
+the same yes worked twice. So a shed should
+count each yes, and use it once.
+
+02:05.251 --> 02:09.240
+Now picture Maya sending a bee home for
+good. New tickets stopped
+
+02:09.240 --> 02:13.230
+right away. But an old ticket kept working,
+until her server told
+
+02:13.230 --> 02:16.913
+the shed. And there's one more thing. Her
+person server sees
+
+02:16.913 --> 02:20.288
+every shed her bees ask about. So choose one
+you trust.
+
+02:20.989 --> 02:24.711
+So, what does it give you? A name for every
+bee, a signature
+
+02:24.711 --> 02:28.310
+on every request, and one place for Maya to
+say yes or no.
+
+02:28.759 --> 02:32.508
+What does it leave open? It can't tell if a
+bee was tricked. And if
+
+02:32.508 --> 02:36.312
+the person server is broken into, all of
+Maya's bees are in trouble.
+
+02:36.762 --> 02:39.837
+And what should you add? Show people the
+shed's words
+
+02:39.837 --> 02:42.971
+first. Keep tickets short. And use each yes
+only once.
+
+02:43.670 --> 02:48.249
+Agent Auth is a first draft, from December
+2026, and it will change. More
+
+02:48.249 --> 02:52.952
+drafts are growing around it, for spending
+limits, and for a second look at
+
+02:52.952 --> 02:57.468
+risky steps. So try it out, but don't build
+your whole garden on it yet.
+
+02:58.168 --> 03:02.903
+A bee that signs its own name, and a person
+who can say no. That's a good start.

@@ -43,8 +43,10 @@ Short videos explain one protocol at a time. Each one tests the protocol with wo
 | [The Wax Seal](https://zelicerica.github.io/AI-Protocols/#film-the-wax-seal) | DPoP | 3:08 |
 | [Pass It On](https://zelicerica.github.io/AI-Protocols/#film-pass-it-on) | OAuth Token Exchange, Transaction Tokens and Identity Chaining | 3:18 |
 | [A Letter of Introduction](https://zelicerica.github.io/AI-Protocols/#film-a-letter-of-introduction) | ID-JAG | 3:55 |
+| [Is This Yours?](https://zelicerica.github.io/AI-Protocols/#film-is-this-yours) | OAuth device sign-in, CIBA, step-up and Rich Authorization Requests | 3:14 |
 | [An ID Card for Every Bee](https://zelicerica.github.io/AI-Protocols/#film-an-id-card-for-every-bee) | SPIFFE and SPIRE | 4:36 |
 | [No, But You Can Ask](https://zelicerica.github.io/AI-Protocols/#film-no-but-you-can-ask) | AuthZEN AARP | 3:17 |
+| [Signed, Bee](https://zelicerica.github.io/AI-Protocols/#film-signed-bee) | Agent Auth (AAuth) | 3:07 |
 | [Ring the Bell](https://zelicerica.github.io/AI-Protocols/#film-ring-the-bell) | Shared Signals, CAEP and RISC | 3:31 |
 
 ## Reading the diagrams

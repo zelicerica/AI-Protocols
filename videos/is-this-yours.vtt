@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00.700 --> 00:05.087
+This video is about saying yes on another
+phone. We'll look at OAuth
+
+00:05.087 --> 00:09.153
+device sign-in, CIBA, step-up, and Rich
+Authorization Requests.
+
+00:09.753 --> 00:13.744
+First, who's who. The bee is Maya's agent,
+on a computer with no
+
+00:13.744 --> 00:17.860
+web browser. The desk is an authorization
+server, the program that
+
+00:17.860 --> 00:21.914
+hands out tickets. And Maya has her phone,
+where she can sign in.
+
+00:22.513 --> 00:25.990
+The bee needs a ticket to read Maya's logs.
+But it can't
+
+00:25.990 --> 00:29.218
+open a sign-in page, and it should never ask
+for her
+
+00:29.218 --> 00:32.508
+password. So the yes has to come from
+another device.
+
+00:33.107 --> 00:37.253
+There are three things to get right. The
+code, the call, and the exact yes.
+
+00:38.054 --> 00:41.517
+First, the code. That's device sign-in. The
+bee shows a
+
+00:41.517 --> 00:44.791
+short code. Maya types it in on her phone,
+signs in,
+
+00:44.791 --> 00:48.129
+and says yes. A moment later, the bee has
+its ticket.
+
+00:48.728 --> 00:53.724
+But here's the trick. Erin starts a sign-in
+on her own computer, and sends Maya
+
+00:53.724 --> 00:58.720
+the code. The page is real, and so is the
+sign-in. Maya types the code, and now
+
+00:58.720 --> 01:03.337
+Erin's computer has Maya's ticket. In our
+test, it worked the first time.
+
+01:03.936 --> 01:09.264
+This really happens. In 2026, a crime
+service called EvilTokens used this
+
+01:09.264 --> 01:14.372
+trick. Microsoft linked it to more than
+twelve thousand email inboxes.
+
+01:14.372 --> 01:19.554
+Even passkeys don't stop it, because Maya
+really is the one signing in.
+
+01:20.153 --> 01:24.298
+A careful desk asks, is this your device,
+and did you start this? And
+
+01:24.298 --> 01:28.623
+when the two devices were in different
+places, our careful desk said no.
+
+01:29.323 --> 01:33.305
+Next, the call. That's CIBA. The bee asks
+the desk, and the desk
+
+01:33.305 --> 01:37.225
+rings Maya's phone. There's no code to type.
+But a pushy caller
+
+01:37.225 --> 01:41.082
+could ring again and again, until she says
+yes just to make it
+
+01:41.082 --> 01:44.816
+stop. We asked twelve times, and one desk
+rang twelve times.
+
+01:45.415 --> 01:49.071
+A careful desk wanted a secret number that
+only Maya knows,
+
+01:49.071 --> 01:52.603
+and it stopped after three rings. It also
+showed the same
+
+01:52.603 --> 01:56.197
+words on both screens, so she knew which
+request was hers.
+
+01:56.897 --> 02:01.280
+Last, the exact yes. Maya agreed to send the
+June report to her team.
+
+02:01.280 --> 02:05.536
+With a Rich Authorization Request, the
+ticket says exactly that. So
+
+02:05.536 --> 02:09.728
+when the bee tried to send it to everyone, a
+careful shed said no.
+
+02:10.328 --> 02:13.850
+A yes gets old, too. That's what step-up is
+for. A sign-
+
+02:13.850 --> 02:17.246
+in from two hours ago was fine for reading.
+But before
+
+02:17.246 --> 02:20.831
+sending anything, the careful shed asked for
+a fresh one.
+
+02:21.532 --> 02:25.596
+Now picture ten bees, all asking Maya for a
+yes. Soon she'll stop
+
+02:25.596 --> 02:29.912
+reading, and just tap. So save the questions
+for what really matters.
+
+02:30.611 --> 02:33.354
+So, what do these give you? A yes from the
+right
+
+02:33.354 --> 02:36.383
+person, with no password shared, for one
+exact thing.
+
+02:36.832 --> 02:39.239
+What do they leave open? Who really started
+the
+
+02:39.239 --> 02:41.901
+request, and whether Maya read it before she
+tapped.
+
+02:42.350 --> 02:46.640
+And what should you add? Only type in a code
+if you started the sign-in
+
+02:46.640 --> 02:50.868
+yourself. Make codes run out fast. And limit
+how often anyone can ask.
+
+02:51.568 --> 02:57.050
+All four are finished standards. In August
+2026, the internet standards group
+
+02:57.050 --> 03:02.816
+added a safety guide. Its advice is to avoid
+device codes for anything sensitive.
+
+03:03.515 --> 03:06.919
+So when a code or a question pops up, stop
+and ask. Is
+
+03:06.919 --> 03:10.513
+this mine? Is it what I want? If you're not
+sure, say no.
